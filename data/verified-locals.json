@@ -1,0 +1,439 @@
+{
+  "schema_version": "21.0.0",
+  "revision": "v21",
+  "audit_date": "2026-12-16",
+  "maintainer": "kverona LLC",
+  "website": "https://elecprep.com",
+  "directory_url": "https://elecprep.com/state-jatc-requirements",
+  "gan_guide_url": "https://elecprep.com/gan-aptitude-test",
+  "methodology_url": "https://elecprep.com/about#methodology",
+  "verification_scope": "Internal primary-source verification by kverona LLC directly against official JATC websites, published policy PDFs, ETA guides, or NYSDOL recruitment notices on December 16, 2026 (not an external third-party audit).",
+  "disclaimer": "Independent educational dataset by kverona LLC. Not affiliated with, endorsed by, or sponsored by the IBEW, NECA, local JATC committees, GAN Human Resources, or the Electrical Training Alliance (ETA).",
+  "summary_counts": {
+    "distinct_verified_locals": 18,
+    "distinct_official_notices": 19,
+    "tier_1_confirmed_eta_air_locals": 5,
+    "tier_1_confirmed_eta_air_notices": 6,
+    "tier_2_published_subjects_vendor_unnamed_locals": 1,
+    "tier_3_confirmed_gan_aptitude_locals": 10,
+    "tier_4_confirmed_pef_unspecified_exam_vendor_locals": 2,
+    "pef_calculator_locals": 12,
+    "pef_checklist_items_total": 96
+  },
+  "national_eta_baseline": {
+    "terminology_note": "ETA (Electrical Training Alliance) is the current name of the former NJATC, and its standardized electrical trades aptitude battery was developed and validated by AIR (American Institutes for Research). Local notices use ETA, NJATC, and AIR interchangeably without implying identical local cutoffs.",
+    "total_questions": 69,
+    "active_testing_minutes": 97,
+    "calculator_allowed": false,
+    "guessing_penalty": false,
+    "sections": [
+      {
+        "part": 1,
+        "name": "Algebra and Functions",
+        "questions": 33,
+        "minutes": 46
+      },
+      {
+        "part": 2,
+        "name": "Reading Comprehension (General Informational & Workplace Passages)",
+        "questions": 36,
+        "minutes": 51
+      }
+    ],
+    "inter_section_break_note": "ETA public guidance references a \"short break\" between sections without fixing an exact minute length.",
+    "scoring_scale": "Norm-referenced 1-9 Stanine scale (no official raw-percentage-to-Stanine conversion table is published by ETA).",
+    "source_url": "https://www.electricaltrainingalliance.org/"
+  },
+  "records": [
+    {
+      "id": "local-716-houston",
+      "local_number": "716",
+      "program_name": "Houston Electrical JATC",
+      "region": "Greater Houston / Gulf Coast, TX",
+      "state": "TX",
+      "evidence_tier": "tier_1_confirmed_eta_air",
+      "exam_provider": "Confirmed ETA General Aptitude Test",
+      "published_subjects": "Algebra & Functions + Reading Comprehension (ETA standardized battery)",
+      "pef_administrator": "None (Oral Interview Selection)",
+      "selection_process": "Year-round monthly oral interviews after passing aptitude threshold",
+      "application_fee_usd": 30,
+      "fee_payment_note": "Money order only",
+      "key_rules_and_deadlines": "Documents due within 30 calendar days of online application or voided. Strict in-person drop-off hours ONLY Mondays 9:00-11:00 AM and Wednesdays 1:00-3:00 PM at 108 Covern St., Houston, TX 77061. Physical original DL, physical original SS card, and current TDLR Apprentice Electrician License ($20 separate state fee). 4,000 substantiated OJT hours exempt both algebra and aptitude test.",
+      "cycle_status_as_of_audit": "Rolling year-round",
+      "primary_source_urls": [
+        "https://www.houstonjatc.com/how-to-apply",
+        "https://www.houstonjatc.com/faq-help"
+      ],
+      "verified_date": "2026-12-16"
+    },
+    {
+      "id": "local-3-nyc",
+      "local_number": "3",
+      "program_name": "Greater NYC JAC Local 3 (NYSDOL Recruitment Notice)",
+      "region": "New York City Metro (within 60 miles of Columbus Circle), NY",
+      "state": "NY",
+      "evidence_tier": "tier_1_confirmed_eta_air",
+      "exam_provider": "Confirmed NJATC/AIR Electrical Trades Aptitude Test (qualifying score 3+)",
+      "published_subjects": "Algebra & Functions + Reading Comprehension (NJATC/AIR battery)",
+      "pef_administrator": "None (Oral Interview)",
+      "selection_process": "Apprenticeship recruitment notice (300 apprentices)",
+      "application_fee_usd": 25,
+      "fee_payment_note": "$25 with hardship waiver available",
+      "key_rules_and_deadlines": "2026 cycle closed (Oct 19-30, 2026). Registered Mail ONLY (Certified Mail rejected; 2,000-letter cap); 2-year residency within 60 miles of Columbus Circle; 1 yr HS algebra (official transcript required after selection prior to indenture).",
+      "cycle_status_as_of_audit": "Closed 2026 cycle (Oct 19-30, 2026)",
+      "primary_source_urls": [
+        "https://dol.ny.gov/ap/jac-ibew-electrical-local"
+      ],
+      "verified_date": "2026-12-16"
+    },
+    {
+      "id": "local-3-westchester-fairfield",
+      "local_number": "3",
+      "program_name": "Westchester-Fairfield JEATC Local 3 (NYSDOL Recruitment Notice)",
+      "region": "Westchester / Fairfield (within 60 miles of White Plains), NY/CT",
+      "state": "NY",
+      "evidence_tier": "tier_1_confirmed_eta_air",
+      "exam_provider": "Confirmed Electrical Trades Aptitude Test (qualifying score 6/9)",
+      "published_subjects": "Algebra & Functions + Reading Comprehension (ETA/AIR battery)",
+      "pef_administrator": "None (Oral Interview)",
+      "selection_process": "Apprenticeship recruitment notice (15 apprentices)",
+      "application_fee_usd": 25,
+      "fee_payment_note": "$25 with hardship waiver available",
+      "key_rules_and_deadlines": "Open July 1, 2026 through June 30, 2027 (postmarked by June 30, 2027). 2-year residency within 60 miles of White Plains; accredited HS diploma/GED; 1 yr algebra/Regents Math with official transcript UPON SUBMISSION; reliable transportation + valid driver license.",
+      "cycle_status_as_of_audit": "Open Jul 1, 2026 - Jun 30, 2027",
+      "primary_source_urls": [
+        "https://dol.ny.gov/ap/westchester-fairfield-jeatc-lu-3-ibew-1"
+      ],
+      "verified_date": "2026-12-16"
+    },
+    {
+      "id": "local-24-baltimore",
+      "local_number": "24",
+      "program_name": "Baltimore Electrical JATC",
+      "region": "Baltimore / Frederick / Salisbury, MD",
+      "state": "MD",
+      "evidence_tier": "tier_1_confirmed_eta_air",
+      "exam_provider": "Confirmed NJATC Electrical Trades Aptitude Test developed & validated by AIR (qualifying score 4+)",
+      "published_subjects": "NJATC/AIR Electrical Trades Aptitude Test",
+      "pef_administrator": "None (Confirm interview details with JATC)",
+      "selection_process": "4-year ETA-curriculum apprenticeship; in-person application year-round",
+      "application_fee_usd": null,
+      "fee_payment_note": "Not itemized on inspected applicants page; confirm at (410) 247-3313",
+      "key_rules_and_deadlines": "Open year-round in person (7:00 AM-3:00 PM; bring valid DL & official HS transcript in person); active Maryland state apprentice license required; tuition free (apprentices purchase school books & required hand tools).",
+      "cycle_status_as_of_audit": "Rolling year-round in person",
+      "primary_source_urls": [
+        "https://www.jatc24.org/applicants/"
+      ],
+      "verified_date": "2026-12-16"
+    },
+    {
+      "id": "local-38-cleveland",
+      "local_number": "38",
+      "program_name": "Cleveland Electrical JATC (CEJATC)",
+      "region": "Cuyahoga County & select Geauga/Lorain townships, OH",
+      "state": "OH",
+      "evidence_tier": "tier_1_confirmed_eta_air",
+      "exam_provider": "Confirmed electrical trade aptitude test developed & validated by AIR",
+      "published_subjects": "AIR electrical trade aptitude battery",
+      "pef_administrator": "None (Oral Committee Interview)",
+      "selection_process": "Oral committee interview; 2-year active eligibility list",
+      "application_fee_usd": null,
+      "fee_payment_note": "Confirm current fee and special military/construction waiver rules via applications@cejatc.org",
+      "key_rules_and_deadlines": "Age 18+, HS/GED, US work authorization, valid DL + reliable transportation across Cuyahoga County & Bainbridge/Chester/Russell (Geauga) & Columbia (Lorain) townships, clean drug test.",
+      "cycle_status_as_of_audit": "Rolling / confirm current intake",
+      "primary_source_urls": [
+        "https://cejatc.org/minimum-qualifications-of-apprenticeship/"
+      ],
+      "verified_date": "2026-12-16"
+    },
+    {
+      "id": "local-357-las-vegas",
+      "local_number": "357",
+      "program_name": "ETISN of Southern Nevada",
+      "region": "Southern Nevada (Las Vegas), NV",
+      "state": "NV",
+      "evidence_tier": "tier_1_confirmed_eta_air",
+      "exam_provider": "Confirmed Electrical Training Alliance (ETA) standardized aptitude test",
+      "published_subjects": "ETA Tech Math / Algebra & Reading Comprehension",
+      "pef_administrator": "None (Panel Interview)",
+      "selection_process": "Online portal (apply.appion.network/Start/ejatcsn) -> upload docs -> ETA test -> panel interview",
+      "application_fee_usd": null,
+      "fee_payment_note": "Fee not published on FAQ; zero tuition (apprentices cover books, basic hand tools, work clothing, boots & transportation)",
+      "key_rules_and_deadlines": "Age 18+, HS/GED, Algebra I (or higher) C+, valid DL + SSN, drug-test readiness. Inside Wireman 8,000 OJT + 720 classroom hrs / Installer Tech 6,000 OJT + 640 classroom hrs.",
+      "cycle_status_as_of_audit": "Rolling online portal",
+      "primary_source_urls": [
+        "https://earnwhileyoulearn.org/faq/",
+        "https://earnwhileyoulearn.org/apprenticeship-and-application/"
+      ],
+      "verified_date": "2026-12-16"
+    },
+    {
+      "id": "local-332-san-jose",
+      "local_number": "332",
+      "program_name": "Silicon Valley ETASV (Inside Commercial Wireman)",
+      "region": "Santa Clara County (Silicon Valley), CA",
+      "state": "CA",
+      "evidence_tier": "tier_2_published_subjects_vendor_unnamed",
+      "exam_provider": "Not explicitly named beyond \"Electrical Training Aptitude Test\" on inspected page",
+      "published_subjects": "Confirmed Algebraic Functions and Reading Comprehension",
+      "pef_administrator": "None (Oral Interview)",
+      "selection_process": "Oral interview; applications remain on file up to 2 years",
+      "application_fee_usd": null,
+      "fee_payment_note": "No class tuition (estimated ~$430/yr books & ~$500 tools)",
+      "key_rules_and_deadlines": "Applications open first 3 days of month only. Updated Official Transcript Procedure effective Dec 1, 2026: upload official Registrar-signed transcript directly to Step #7 (or email transcripts@etasv.org / Parchment); Integrated Math 1-3 / Common Core 1-3 requires written district clarification confirming Algebra. 4,000+ C-10 hours exempt HS/math prereqs; veterans with DD-214 + 2-yr electrical-MOS tech school bypass aptitude test to oral interview.",
+      "cycle_status_as_of_audit": "Monthly (days 1-3)",
+      "primary_source_urls": [
+        "https://www.etasv.org/inside-commercial-wireman"
+      ],
+      "verified_date": "2026-12-16"
+    },
+    {
+      "id": "local-11-los-angeles",
+      "local_number": "11",
+      "program_name": "Electrical Training Institute (ETI) of Southern California",
+      "region": "Los Angeles County, CA",
+      "state": "CA",
+      "evidence_tier": "tier_3_confirmed_gan_aptitude",
+      "exam_provider": "Confirmed GAN Aptitude Test Battery (140 minutes)",
+      "published_subjects": "5 topics: Mathematical Reasoning [Computation], Numerical Reasoning, Reading, Mechanical Reasoning, Paper Folding",
+      "pef_administrator": "GAN / ETI Portal PEF (weighted up to 40%)",
+      "selection_process": "GAN Aptitude Exam + PEF ranking",
+      "application_fee_usd": null,
+      "fee_payment_note": "Confirm current fee in ETI portal",
+      "key_rules_and_deadlines": "14-day electronic upload cutoff from portal access (missing deadline cancels application and requires full reapplication). Originals and sealed official transcripts verified later upon boot-camp invitation. Algebra I C+ required.",
+      "cycle_status_as_of_audit": "Portal-controlled intake",
+      "primary_source_urls": [
+        "https://www.laett.com/index.cfm?page=Inside20Wireman&zone=%2Funionactive%2Fview_page.cfm"
+      ],
+      "verified_date": "2026-12-16"
+    },
+    {
+      "id": "local-20-dallas",
+      "local_number": "20",
+      "program_name": "North Texas Electrical JATC (NTEJATC)",
+      "region": "Dallas-Fort Worth / North Texas, TX",
+      "state": "TX",
+      "evidence_tier": "tier_3_confirmed_gan_aptitude",
+      "exam_provider": "Confirmed GAN Aptitude Test Battery (120 minutes, effective Dec 1, 2026)",
+      "published_subjects": "5 sections including Spatial Ability / Paper Folding",
+      "pef_administrator": "GAN Human Resources PEF (40% weight)",
+      "selection_process": "50% Aptitude + 40% PEF + 10% Recommendation Letter",
+      "application_fee_usd": 20,
+      "fee_payment_note": "$20 application fee; separate $20 Texas TDLR Apprentice License",
+      "key_rules_and_deadlines": "14-day PEF cutoff from GAN setup email. Official transcripts ONLY via Parchment or mailed sealed from school (emailed/unofficial rejected). DL without Restriction B. Rec-Letter Reconciliation: Applicant Info calls it optional (0/10% if omitted), whereas Transition PDF pp. 1 & 3 direct applicants (incl. ranked opt-in applicants) to submit with PEF within 14 days. Existing ranked applicants after Dec 14, 2026 have one-time Feb 1, 2027 opt-in cutoff (replaces prior score even if lower; does NOT extend existing 1-year ranking expiration from original interview).",
+      "cycle_status_as_of_audit": "Active GAN transition (opt-in deadline Feb 1, 2027)",
+      "primary_source_urls": [
+        "https://ntejatc.org/wp-content/uploads/2026/12/GAN-Transition-Plan-V2.pdf",
+        "https://ntejatc.org/index.php/applicant-information"
+      ],
+      "verified_date": "2026-12-16"
+    },
+    {
+      "id": "local-26-dc",
+      "local_number": "26",
+      "program_name": "IBEW Local 26 JATC (Inside Metro & Tech Services)",
+      "region": "Washington, DC / MD / Northern VA",
+      "state": "DC",
+      "evidence_tier": "tier_3_confirmed_gan_aptitude",
+      "exam_provider": "Confirmed 5-section GAN Aptitude Test Battery",
+      "published_subjects": "5-section GAN battery (no minimum passing score)",
+      "pef_administrator": "GAN PEF (replaces oral interviews)",
+      "selection_process": "Combined GAN aptitude + substantiated PEF ranking",
+      "application_fee_usd": null,
+      "fee_payment_note": "Verify current cycle fee on jatc26.org/application-faq/",
+      "key_rules_and_deadlines": "PEF closes permanently 2 weeks (14 days) after begun. Only substantiated uploaded documents earn PEF credit; prior TradeSchool files must be re-uploaded; prior aptitude and interview scores do not transfer. 2026 transition PDF covers Inside Metro & Tech Services—verify active 2027 instructions.",
+      "cycle_status_as_of_audit": "Verify active 2027 FAQ",
+      "primary_source_urls": [
+        "https://www.jatc26.org/wp-content/uploads/2026/02/GAN-Bullet-Points-1.pdf",
+        "https://www.jatc26.org/application-faq/"
+      ],
+      "verified_date": "2026-12-16"
+    },
+    {
+      "id": "local-68-denver",
+      "local_number": "68",
+      "program_name": "Denver Joint Electrical Apprenticeship & Training Committee (DJEATC)",
+      "region": "Denver Metro / Eastern Colorado, CO",
+      "state": "CO",
+      "evidence_tier": "tier_3_confirmed_gan_aptitude",
+      "exam_provider": "Confirmed 5-section GAN Human Resources exam",
+      "published_subjects": "5-section GAN battery",
+      "pef_administrator": "GAN Human Resources PEF (mandatory prior to exam scheduling)",
+      "selection_process": "GAN Aptitude + mandatory PEF; 1-year rank validity",
+      "application_fee_usd": 35,
+      "fee_payment_note": "$35 application fee; $20 official GAN study guide",
+      "key_rules_and_deadlines": "Spring window Feb 1-Mar 31; Fall window Aug 1-Sep 30. 14-day cutoff from initial GAN email (missing disqualifies application). SkillsPrep Tech Math accepted; up to 10 recommendation letters; prior external scores do not transfer.",
+      "cycle_status_as_of_audit": "Spring Feb 1 - Mar 31 / Fall Aug 1 - Sep 30",
+      "primary_source_urls": [
+        "https://djeatc68.com/applicant-faq/"
+      ],
+      "verified_date": "2026-12-16"
+    },
+    {
+      "id": "local-103-boston",
+      "local_number": "103",
+      "program_name": "Greater Boston JATC",
+      "region": "Greater Boston, MA",
+      "state": "MA",
+      "evidence_tier": "tier_3_confirmed_gan_aptitude",
+      "exam_provider": "Confirmed 5-section GAN exam (3-hour session)",
+      "published_subjects": "5-area GAN blueprint (no pegboard/dexterity; published blueprint does not list Algebra & Functions)",
+      "pef_administrator": "Mandatory GAN PEF (replaces oral interviews)",
+      "selection_process": "GAN aptitude + PEF (scores not released; no minimum passing score)",
+      "application_fee_usd": null,
+      "fee_payment_note": "Free official digital GAN guide & free in-person prep classes offered by JATC",
+      "key_rules_and_deadlines": "2027 Application Cycle: January 4-29, 2027. Prioritize Boston JATC free official digital GAN guide and free in-person prep classes first.",
+      "cycle_status_as_of_audit": "2027 Cycle Jan 4-29, 2027",
+      "primary_source_urls": [
+        "https://bostonjatc.com/interested-in-applying/",
+        "https://bostonjatc.com/current-applicants/"
+      ],
+      "verified_date": "2026-12-16"
+    },
+    {
+      "id": "local-640-phoenix",
+      "local_number": "640",
+      "program_name": "Phoenix Electrical JATC (PEJATC)",
+      "region": "Central & Northern Arizona, AZ",
+      "state": "AZ",
+      "evidence_tier": "tier_3_confirmed_gan_aptitude",
+      "exam_provider": "Confirmed 5-section GAN exam",
+      "published_subjects": "5-section GAN battery (no minimum passing score)",
+      "pef_administrator": "Mandatory GAN PEF (replaces oral interview)",
+      "selection_process": "GAN Aptitude + mandatory PEF",
+      "application_fee_usd": 40,
+      "fee_payment_note": "$40 fee; PEJATC does not supply official study materials",
+      "key_rules_and_deadlines": "Fall 2027 deadline February 15, 2027 @ 4:00 PM; 30 days to complete once started. Over 2,000 documented electrical hours OR 3+ years active-duty DD-214 exempts HS/algebra prerequisites.",
+      "cycle_status_as_of_audit": "Fall 2027 deadline Feb 15, 2027",
+      "primary_source_urls": [
+        "https://pejatc.org/how-to-apply/"
+      ],
+      "verified_date": "2026-12-16"
+    },
+    {
+      "id": "local-48-portland",
+      "local_number": "48",
+      "program_name": "NECA-IBEW Electrical Training Center (NIETC)",
+      "region": "Northern Oregon / Southwest Washington, OR/WA",
+      "state": "OR",
+      "evidence_tier": "tier_3_confirmed_gan_aptitude",
+      "exam_provider": "Confirmed multi-section GAN exam (no calculators)",
+      "published_subjects": "Multi-section GAN battery",
+      "pef_administrator": "Mandatory PEF prior to test scheduling",
+      "selection_process": "GAN + PEF ranking; 2-year bar once ranked",
+      "application_fee_usd": 60,
+      "fee_payment_note": "$60 fee (waived <185% poverty/SNAP via applications@nietc.org)",
+      "key_rules_and_deadlines": "Online window Jan 4 (12:01 AM) - Jan 8, 2027 (4:00 PM). Applicant-specific PEF instructions govern over generic dates; unofficial transcripts OK; password-protected PDFs rejected; W-2 alone capped at 1,000 hours; up to 3 rec letters (highest used). Free NIETC Aptitude Test Prep course available.",
+      "cycle_status_as_of_audit": "Jan 4-8, 2027 window",
+      "primary_source_urls": [
+        "https://nietc.org/current-application-openings/",
+        "https://nietc.org/preparing-for-the-aptitude-test-and-the-interview-2/"
+      ],
+      "verified_date": "2026-12-16"
+    },
+    {
+      "id": "local-292-minneapolis",
+      "local_number": "292",
+      "program_name": "Minneapolis Electrical JATC",
+      "region": "Minneapolis Metro / Central Minnesota, MN",
+      "state": "MN",
+      "evidence_tier": "tier_3_confirmed_gan_aptitude",
+      "exam_provider": "Confirmed GAN Aptitude Test Battery (held 4x/year)",
+      "published_subjects": "Multi-area GAN battery",
+      "pef_administrator": "GAN Human Resources PEF",
+      "selection_process": "0-100 composite score (GAN + PEF + Recommendation Letter); 1-year list",
+      "application_fee_usd": null,
+      "fee_payment_note": "Zero tuition; recommends official GAN HR study guide",
+      "key_rules_and_deadlines": "Winter thru Feb 15, 2027 (-> Mar 24-25 test); Spring Feb 16-Apr 25 (-> Jun 3 test). Distinct personal 30-day application & GAN PEF completion window (official transcripts not required); Algebra C (75%)+ or ETA Tech Math.",
+      "cycle_status_as_of_audit": "Quarterly (Winter thru Feb 15, 2027)",
+      "primary_source_urls": [
+        "https://mplsjatc.org/qualifications-deadlines/",
+        "https://mplsjatc.org/faq/"
+      ],
+      "verified_date": "2026-12-16"
+    },
+    {
+      "id": "local-683-columbus",
+      "local_number": "683",
+      "program_name": "The Electrical Trades Center (ETC)",
+      "region": "Central Ohio (Columbus), OH",
+      "state": "OH",
+      "evidence_tier": "tier_3_confirmed_gan_aptitude",
+      "exam_provider": "Confirmed GAN Aptitude Test Battery",
+      "published_subjects": "6 Named Abilities: reading, numerical computation, numerical reasoning, paper folding, problem-solving, mechanical comprehension (\"Electrical construction knowledge is not part of the aptitude test\")",
+      "pef_administrator": "GAN PEF (combined 0-100 score)",
+      "selection_process": "0-100 score from GAN + PEF; scores within 60 days",
+      "application_fee_usd": 50,
+      "fee_payment_note": "$50 fee; links official GAN guide at ganhumanresources.com/study-guide-1",
+      "key_rules_and_deadlines": "Age 17+ to apply (<=60d before HS grad w/ advisor letter; 18 to hire), Algebra C+ or ETA Tech Math, birth certificate copy, no calculators/late admittance. Window note: main ETC steps list 60-day completion window after $50 fee (official transcripts NOT required for PEF), while a lower section also cites a 30-day online app window & 90-day test scheduling—confirm active portal cutoff.",
+      "cycle_status_as_of_audit": "Rolling year-round",
+      "primary_source_urls": [
+        "https://www.electricaltrades.org/application-process-2-25/"
+      ],
+      "verified_date": "2026-12-16"
+    },
+    {
+      "id": "local-58-detroit",
+      "local_number": "58",
+      "program_name": "Metro Detroit Electrical Industry Training Center (EITC)",
+      "region": "Metro Detroit, MI",
+      "state": "MI",
+      "evidence_tier": "tier_3_confirmed_gan_aptitude",
+      "exam_provider": "Confirmed GAN Testing Systems partnership",
+      "published_subjects": "Exact section list and test duration NOT published on inspected pages",
+      "pef_administrator": "GAN Human Resources PEF",
+      "selection_process": "GAN Aptitude + GAN PEF; 1-year list; 2-year cross-program lock",
+      "application_fee_usd": 50,
+      "fee_payment_note": "$50 Inside/Sound; $30 Residential",
+      "key_rules_and_deadlines": "Portal closed until Spring 2027 (create account >=1 week prior); PEF link arrives <=30 days after portal closes; bring physical Social Security card + Photo ID to exam.",
+      "cycle_status_as_of_audit": "Closed until Spring 2027",
+      "primary_source_urls": [
+        "https://detroiteitc.org/apply/",
+        "https://detroiteitc.org/sample-test/",
+        "https://detroiteitc.org/faq/"
+      ],
+      "verified_date": "2026-12-16"
+    },
+    {
+      "id": "local-481-indianapolis",
+      "local_number": "481",
+      "program_name": "Electrical Training Institute (ETI) of Central Indiana",
+      "region": "Central Indiana (Indianapolis), IN",
+      "state": "IN",
+      "evidence_tier": "tier_4_confirmed_pef_unspecified_exam_vendor",
+      "exam_provider": "In-person aptitude test; exact exam vendor & section blueprint NOT explicitly named on inspected FAQ/process pages (do NOT infer 5-area GAN test from PEF alone)",
+      "published_subjects": "Not itemized on inspected pages",
+      "pef_administrator": "Confirmed GAN Human Resources PEF (effective Oct 1, 2026)",
+      "selection_process": "Aptitude test (no minimum score) + GAN PEF + top-scoring candidates invited to oral panel interview",
+      "application_fee_usd": 50,
+      "fee_payment_note": "$50 TradeSchool fee (up to 5 classes/year)",
+      "key_rules_and_deadlines": "Strict 14-day GAN PEF window from qualified email (missing closes app & bars testing). Official transcripts ONLY (sealed HS envelope or Parchment) within 30 days. NO documents accepted day of interview; highest-scoring recommendation letter used.",
+      "cycle_status_as_of_audit": "Rolling year-round TradeSchool app",
+      "primary_source_urls": [
+        "https://eti-indy.org/application-process2/",
+        "https://eti-indy.org/faq/"
+      ],
+      "verified_date": "2026-12-16"
+    },
+    {
+      "id": "local-134-chicago",
+      "local_number": "134",
+      "program_name": "IN-Tech / Electrical Joint Apprenticeship & Training Trust (EJATT)",
+      "region": "Cook County (Chicago), IL",
+      "state": "IL",
+      "evidence_tier": "tier_4_confirmed_pef_unspecified_exam_vendor",
+      "exam_provider": "Aptitude test vendor & scoring scale NOT publicly specified in FAQ (do NOT assume GAN)",
+      "published_subjects": "Official study guide issued at Visit 2",
+      "pef_administrator": "Local PEF",
+      "selection_process": "Two-visit in-person registration -> exam + local PEF",
+      "application_fee_usd": null,
+      "fee_payment_note": "Confirm current fee during in-person registration",
+      "key_rules_and_deadlines": "In-person registration Wednesdays 9:00-11:00 AM in Alsip, IL through February 2027 (-> March 2027 test); 2 separate visits required (no same-day returns).",
+      "cycle_status_as_of_audit": "Wednesdays 9-11 AM thru Feb 2027",
+      "primary_source_urls": [
+        "https://ejatt.com/about-in-tech/faqs/"
+      ],
+      "verified_date": "2026-12-16"
+    }
+  ]
+}

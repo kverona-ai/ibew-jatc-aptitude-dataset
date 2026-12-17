@@ -1,0 +1,45 @@
+{
+  "title": "IBEW & JATC Apprenticeship Aptitude Test Provider Dataset, 4-Tier Evidence Taxonomy & DST-Safe PEF Deadline Reference Toolkit (v21)",
+  "upload_type": "dataset",
+  "description": "Open MIT-licensed primary-source dataset (v21, verified December 16, 2026) cataloging 18 distinct US IBEW / JATC electrical apprenticeship locals across 19 official recruitment jurisdictions and notices using a 4-tier evidence separation taxonomy (Confirmed Exam Provider vs. Published Exam Subjects vs. PEF Administrator), alongside 96 tiered Personal Experience Form (PEF) documentation checklist rules across 12 verified locals and zero-dependency ES modules for DST-safe UTC calendar-date / RFC 5545 .ics deadline reminders and 2D Cartesian spatial paper-folding verification. Powering ElecPrep (https://elecprep.com). Independent open dataset by kverona LLC; not affiliated with the IBEW, NECA, local JATCs, GAN Human Resources, or the Electrical Training Alliance (ETA).",
+  "creators": [
+    {
+      "name": "kverona LLC",
+      "affiliation": "ElecPrep (https://elecprep.com)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "IBEW",
+    "JATC",
+    "electrical apprenticeship",
+    "aptitude test",
+    "Electrical Training Alliance",
+    "GAN Human Resources",
+    "Personal Experience Form",
+    "open dataset",
+    "vocational education"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://elecprep.com/",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://elecprep.com/state-jatc-requirements",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "https://elecprep.com/gan-aptitude-test",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "https://github.com/kverona-ai/ibew-jatc-aptitude-dataset",
+      "relation": "isIdenticalTo",
+      "resource_type": "software"
+    }
+  ]
+}

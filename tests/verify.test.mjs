@@ -1,0 +1,100 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import { addDaysIso, computePefDeadline, buildPefIcs } from '../src/pef-deadline.mjs';
+import { reflectPoint, unfoldHoles, verifyGearTrain } from '../src/paper-folding-verifier.mjs';
+
+const localsData = JSON.parse(fs.readFileSync(new URL('../data/verified-locals.json', import.meta.url), 'utf8'));
+const pefData = JSON.parse(fs.readFileSync(new URL('../data/pef-deadlines.json', import.meta.url), 'utf8'));
+const csvRaw = fs.readFileSync(new URL('../data/verified-locals.csv', import.meta.url), 'utf8').trim();
+
+test('verified-locals.json matches 4-tier evidence counts (18 locals / 19 notices)', () => {
+  assert.equal(localsData.records.length, 19);
+  const distinctLocals = new Set(localsData.records.map((r) => r.local_number));
+  assert.equal(distinctLocals.size, 18);
+
+  const byTier = {};
+  for (const r of localsData.records) {
+    byTier[r.evidence_tier] = (byTier[r.evidence_tier] || 0) + 1;
+    assert.ok(r.primary_source_urls.length >= 1, `Missing source URL for ${r.id}`);
+    assert.equal(r.verified_date, '2026-12-16');
+  }
+  assert.equal(byTier.tier_1_confirmed_eta_air, 6);
+  assert.equal(byTier.tier_2_published_subjects_vendor_unnamed, 1);
+  assert.equal(byTier.tier_3_confirmed_gan_aptitude, 10);
+  assert.equal(byTier.tier_4_confirmed_pef_unspecified_exam_vendor, 2);
+});
+
+test('verified-locals.csv has header + 19 data rows', () => {
+  const lines = csvRaw.split('\n');
+  assert.equal(lines.length, 20);
+});
+
+test('pef-deadlines.json contains 12 locals and 96 checklist items', () => {
+  assert.equal(pefData.locals_count, 12);
+  assert.equal(pefData.items_total, 96);
+  const actualItems = Object.values(pefData.locals).reduce((s, x) => s + x.items.length, 0);
+  assert.equal(actualItems, 96);
+});
+
+test('DST-safe UTC addDaysIso handles spring-forward, fall-back, and leap years cleanly', () => {
+  // Across US Fall Back (Nov 1, 2026)
+  assert.equal(addDaysIso('2026-10-25', 14), '2026-11-08');
+  assert.equal(addDaysIso('2026-10-20', 30), '2026-11-19');
+  // Across US Spring Forward (Mar 14, 2027)
+  assert.equal(addDaysIso('2027-03-01', 14), '2027-03-15');
+  assert.equal(addDaysIso('2027-03-10', 14), '2027-03-24');
+  // Across Leap Day (Feb 29, 2028)
+  assert.equal(addDaysIso('2028-02-20', 14), '2028-03-05');
+  // Reject invalid calendar dates
+  assert.equal(addDaysIso('2027-02-29', 14), null);
+  assert.equal(addDaysIso('2027-13-01', 14), null);
+});
+
+test('computePefDeadline and buildPefIcs separate [ESTIMATE] from GOVERNING OFFICIAL RULE', () => {
+  const tx = pefData.locals.TX;
+  const calc = computePefDeadline(tx, '2027-03-01', '2027-03-05');
+  assert.equal(calc.targetIso, '2027-03-15');
+  assert.equal(calc.diffDays, 10);
+  assert.equal(calc.isEstimate, true);
+
+  const ics = buildPefIcs(tx, '2027-03-01', '20261217T000000Z');
+  assert.ok(ics.includes('DTSTART;VALUE=DATE:20270315'));
+  assert.ok(ics.includes('DTEND;VALUE=DATE:20270316'));
+  assert.ok(ics.includes('[ESTIMATE] Dallas–Fort Worth Local 20'));
+  assert.ok(ics.includes('GOVERNING OFFICIAL RULE:'));
+  assert.equal((ics.match(/BEGIN:VALARM/g) || []).length, 3);
+});
+
+test('2D Cartesian paper-folding reflection matches ElecPrep worked audit proof', () => {
+  // Published worked proof on https://elecprep.com/about#methodology
+  const singleFold = unfoldHoles([{ x: 0.44, y: 0.14 }], [{ type: 'vertical', c: 0.5 }]);
+  assert.deepEqual(singleFold, [
+    { x: 0.44, y: 0.14 },
+    { x: 0.56, y: 0.14 }
+  ]);
+
+  // 2-fold (vertical + horizontal) produces 4 symmetric quadrant holes
+  const quadFold = unfoldHoles(
+    [{ x: 0.25, y: 0.25 }],
+    [{ type: 'vertical', c: 0.5 }, { type: 'horizontal', c: 0.5 }]
+  );
+  assert.deepEqual(quadFold, [
+    { x: 0.25, y: 0.25 },
+    { x: 0.25, y: 0.75 },
+    { x: 0.75, y: 0.25 },
+    { x: 0.75, y: 0.75 }
+  ]);
+
+  // Diagonal reflection across y = x
+  assert.deepEqual(reflectPoint({ x: 0.2, y: 0.8 }, { type: 'diag_main' }), { x: 0.8, y: 0.2 });
+});
+
+test('Idealized gear-train verifier matches ElecPrep worked audit proof', () => {
+  // Published worked proof: Gear A (20T, 60 RPM CW) <-> Gear B (40T) <-> Gear C (10T)
+  const result = verifyGearTrain([20, 40, 10], 60, 'CW');
+  assert.equal(result.outputRpm, 120);
+  assert.equal(result.outputDirection, 'CW');
+  assert.equal(result.intermediate[1].rpm, 30);
+  assert.equal(result.intermediate[1].direction, 'CCW');
+});

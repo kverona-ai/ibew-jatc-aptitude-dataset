@@ -1,0 +1,34 @@
+{
+  "name": "ibew-jatc-aptitude-dataset",
+  "version": "21.0.0",
+  "description": "Open primary-source dataset of US IBEW / JATC apprenticeship aptitude test providers, 4-tier evidence taxonomy, 12-local PEF rules, DST-safe UTC deadline/.ics calculator, and 2D paper-folding reflection verifier.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./pef-deadline": "./src/pef-deadline.mjs",
+    "./paper-folding-verifier": "./src/paper-folding-verifier.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "ibew",
+    "jatc",
+    "electrician-apprenticeship",
+    "gan-aptitude-test",
+    "pef-deadline",
+    "electrical-training-alliance",
+    "open-data",
+    "ics-calendar",
+    "paper-folding",
+    "elecprep"
+  ],
+  "homepage": "https://elecprep.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kverona-ai/ibew-jatc-aptitude-dataset.git"
+  },
+  "author": "kverona LLC <support@elecprep.com>",
+  "license": "MIT"
+}

@@ -1,0 +1,696 @@
+{
+  "schema_version": "21.0.0",
+  "revision": "v21",
+  "audit_date": "2026-12-16",
+  "maintainer": "kverona LLC",
+  "interactive_tool_url": "https://elecprep.com/#pef-checklist",
+  "warning": "Calculated calendar dates are [ESTIMATE] reminders only. Always verify governing official deadlines, hours, and local timezones directly on your JATC portal or notice.",
+  "locals_count": 12,
+  "items_total": 96,
+  "locals": {
+    "CA": {
+      "code": "CA",
+      "localName": "Los Angeles Local 11 (ETI)",
+      "triggerLabel": "Date ETI granted PEF portal access:",
+      "windowDays": 14,
+      "fixedWindowNote": "14-day clock starts from portal access — missing deadline cancels your application (full reapplication required). Originals & sealed official transcripts are verified later if invited to boot camp.",
+      "items": [
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Government Photo ID & Valid Driver’s License",
+          "detail": "Confirm expiration date and exact legal name match across your ETI portal profile."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "High School Diploma / GED & Algebra I (C or better)",
+          "detail": "Upload initial proof for PEF; keep sealed official transcripts & original documents ready for boot-camp verification (no photocopies accepted at boot camp)."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "PEF Portal Login & 14-Day Countdown Verified",
+          "detail": "Log the exact date your PEF access opened—missing the 14-day window cancels your application."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Final PDF Bundle Checked & Uploaded Before Day 14",
+          "detail": "Verify every PDF opens cleanly and matches every PEF claim—undocumented or inaccurate claims earn zero credit."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "Electrical / Construction Work Verification Letters",
+          "detail": "Employer letters on company letterhead or W-2s/pay stubs showing dates, duties, and hours worked."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "Trade School, Pre-Apprenticeship, or CTE Certificates",
+          "detail": "Completion certificates and course transcripts for electrical, blueprint, or construction programs."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "Safety & Industry Certifications (OSHA-10 / First Aid / CPR)",
+          "detail": "Clean PDF scans showing certification numbers and active dates."
+        },
+        {
+          "tier": "cond",
+          "tag": "CONDITIONAL",
+          "title": "Military Service Documentation (DD-214, if veteran)",
+          "detail": "Member-4 copy showing honorable service / MOS for applicable waivers and PEF points."
+        }
+      ]
+    },
+    "TX": {
+      "code": "TX",
+      "localName": "Dallas–Fort Worth Local 20 (North Texas JATC)",
+      "triggerLabel": "Date North Texas JATC sent GAN setup/PEF email:",
+      "windowDays": 14,
+      "fixedWindowNote": "14 days from GAN email: new applicants who miss cutoff are not scheduled & must reapply; ranked opt-in applicants (by Feb 1, 2027) keep prior score & forfeit re-opt-in without extending their 1-year ranking expiration from original interview.",
+      "items": [
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Government Photo ID, Driver’s License (No Restriction B) & Birth Certificate",
+          "detail": "Also obtain a Texas TDLR Electrical Apprentice License ($20 separate state fee) and upload license image."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Official Transcripts via Parchment or Mailed Sealed + Algebra (No GED Algebra)",
+          "detail": "Emailed and unofficial transcripts are NOT accepted; 1 yr HS Algebra passing (or ETA Tech Math); keep copies for post-app steps."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "2-Week (14-Day) GAN PEF Upload Window Logged ($20 App Fee)",
+          "detail": "Track your exact GAN setup email date; new applicants who miss the 2-week cutoff are not scheduled and must reapply."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "All PDFs Audited & Uploaded Before Day 14",
+          "detail": "Double-check every attachment is legible and matches the exact experience dates entered."
+        },
+        {
+          "tier": "opt",
+          "tag": "10% WEIGHT · UPLOAD W/ PEF",
+          "title": "Recommendation Letter (10% Weight — Reconcile Applicant Info vs. Transition PDF)",
+          "detail": "Applicant Info labels it optional (0/10% if omitted), while Transition PDF pp. 1 & 3 direct turning it in with PEF inside 14 days—prepare and submit inside your 2-week window."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "Documented Electrical / Construction Experience",
+          "detail": "Signed employer verification letters or pay stubs proving hours and job duties for the 40% PEF score."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "Trade Courses, OSHA-10, or Pre-Apprenticeship Proofs",
+          "detail": "Certificates and transcripts verifying technical training listed on your PEF."
+        },
+        {
+          "tier": "cond",
+          "tag": "CONDITIONAL",
+          "title": "Existing Ranked Applicants: Feb 1, 2027 One-Time Opt-In Decision",
+          "detail": "Only if already ranked after Dec 14, 2026: opting in permanently replaces old score (even if lower) without extending your 1-year list expiry from original interview."
+        }
+      ]
+    },
+    "DC": {
+      "code": "DC",
+      "localName": "Washington, DC Local 26 (Inside Metro & Tech Services)",
+      "triggerLabel": "Date you opened/began your Local 26 PEF:",
+      "windowDays": 14,
+      "fixedWindowNote": "PEF closes permanently 14 days after begun (no reopening). Do not start until PDFs are ready! (2026 transition PDF applied to Inside Metro & Tech Services; verify active 2027 instructions & other tracks on jatc26.org/application-faq/.)",
+      "items": [
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Confirm Inside Metro vs. Technology Services Track Scope",
+          "detail": "Verify your exact Local 26 program track and active GAN invitation instructions."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Track Exact 2-Week PEF Window Before Opening",
+          "detail": "Do not start the PEF until your PDFs are ready—once closed after 2 weeks, Local 26 states it cannot be reopened."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Acknowledge Fresh Scoring (No Prior Score Transfers)",
+          "detail": "Neither previous aptitude scores nor previous interview scores transfer into the GAN/PEF system."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Final Audit of Every Uploaded PEF Attachment",
+          "detail": "Confirm every claim on your PEF has a matching uploaded document—unsubstantiated entries earn zero credit."
+        },
+        {
+          "tier": "cond",
+          "tag": "CONDITIONAL",
+          "title": "Re-Upload ALL Previously Uploaded TradeSchool Files",
+          "detail": "Required if you applied previously: Local 26 explicitly requires re-uploading supporting documents even if already in TradeSchool."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "Substantiated Work & Electrical Experience Proof",
+          "detail": "Employer letters, W-2s, or supervisor verifications supporting every work history claim."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "Optional Transcripts / Algebra / Tech School Records",
+          "detail": "Official transcripts are no longer mandatory to apply, but upload documented coursework if claiming PEF credit."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "OSHA-10 / Safety / Trade Licenses & Certificates",
+          "detail": "Clean PDF scans of every relevant safety card or electrical helper registration."
+        }
+      ]
+    },
+    "CO": {
+      "code": "CO",
+      "localName": "Denver Local 68 (DJEATC)",
+      "triggerLabel": "Date you received the initial GAN Human Resources email:",
+      "windowDays": 14,
+      "fixedWindowNote": "14-day clock starts from receipt of the initial GAN Human Resources email (check spam/junk folders!) — missing deadline disqualifies your application and requires reapplying when windows are open.",
+      "items": [
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Apply Inside Spring (Feb 1–Mar 31) or Fall (Aug 1–Sep 30) Window ($35)",
+          "detail": "Valid driver’s license (temporary DMV paper accepted while renewing), HS/GED or Associate’s degree+, and Algebra I or SkillsPrep.org online Tech Math."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Monitor Junk/Spam for Initial GAN Email (14-Day Clock Starts Immediately)",
+          "detail": "DJEATC warns you have exactly 2 weeks from when you first receive the GAN email—missing it disqualifies your application."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Complete Application & PEF BEFORE Test Scheduling",
+          "detail": "Tests run the 2nd, 3rd, and 4th Fridays monthly; prior aptitude scores from other JATCs do not transfer."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "All PEF Proofs Audited Before Day 14 Cutoff",
+          "detail": "Confirm every document opens cleanly; ranking list expires after 1 year (re-evaluation eligible after 90 days with 450 electrical hrs or 2+ trade classes)."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "Employment Verification & Affidavit of Experience",
+          "detail": "Year-end pay stub showing hours, company-letterhead employer letter with hours/duties/contact, or W-2 + pay stub."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "Letters of Recommendation (Up to 10 Accepted) & Resume",
+          "detail": "Denver DJEATC accepts up to 10 recommendation letters from work, family, or friends plus a current resume."
+        },
+        {
+          "tier": "opt",
+          "tag": "OPTIONAL ($20)",
+          "title": "Official GAN Study Guide ($20) + Free 60-Item GAN Battery",
+          "detail": "DJEATC links GAN Human Resources’ $20 digital study guide; pair with our free 60-item 5-area GAN Practice Battery."
+        },
+        {
+          "tier": "cond",
+          "tag": "CONDITIONAL",
+          "title": "Military DD-214 Member 4 & Translated Foreign Transcripts (if applicable)",
+          "detail": "Include DD-214 Member 4 if veteran, or officially translated transcripts for foreign schooling."
+        }
+      ]
+    },
+    "MN": {
+      "code": "MN",
+      "localName": "Minneapolis Local 292 (Minneapolis Electrical JATC)",
+      "triggerLabel": "Date you opened your Local 292 online application (30-day personal completion window):",
+      "windowDays": 30,
+      "fixedWindowNote": "30-day personal application & GAN PEF completion window from opening your online app (distinct from quarterly open-by windows: Winter thru Feb 15, 2027 → Mar 24–25 test; Spring Feb 16–Apr 25 → Jun 3 test).",
+      "items": [
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Age 17+ to Apply (18 to Hire) & Valid Driver’s License",
+          "detail": "Verify valid driver’s license before starting your 30-day application clock (process may take 1+ week to verify)."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "HS Diploma / GED Score Report (or Advisor On-Track Letter)",
+          "detail": "Official transcripts are NOT required—upload legible copies directly through the GAN PEF portal."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Algebra I Credit with C (75%) or Better (or ETA Tech Math)",
+          "detail": "1 full credit HS algebra C (75%)+, post-HS algebra C+, or ETA Online Tech Math completion record."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Complete Online App + GAN PEF Uploads Within 30 Days",
+          "detail": "Start by the quarterly OPEN BY date (Feb 15 / Apr 25 / Jul 15 / Sep 30, 2027) and finish verification within 30 days."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "Electrical Construction or IBEW Recommendation Letter(s)",
+          "detail": "Letters of recommendation factor directly into your 0–100 combined ranking score alongside GAN + PEF."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "Pre-Apprentice Work Experience & >125-Hr Certificate Programs",
+          "detail": "Upload employer/program proof for electrical trade school, pre-apprentice hours, or >125-hr certificate programs."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "ETA Online Interim Credentials Course Completion",
+          "detail": "Minneapolis JATC lists ETA Interim Credentials among key ways applicants improve ranking score."
+        },
+        {
+          "tier": "opt",
+          "tag": "STUDY PREP",
+          "title": "Review GAN Human Resources Study Guide + Free 60-Item GAN Battery",
+          "detail": "Pair the official GAN HR study guide recommended by Local 292 with our free 5-area GAN Practice Battery."
+        }
+      ]
+    },
+    "MI": {
+      "code": "MI",
+      "localName": "Detroit Local 58 (Metro Detroit EITC)",
+      "triggerLabel": "Your GAN PEF email deadline (link arrives ≤30 days after Spring 2027 portal closes):",
+      "windowDays": null,
+      "fixedWindowNote": "Portal closed until Spring 2027 (create user account ≥1 week prior; $50 Inside / $30 Residential). GAN Human Resources PEF link arrives ≤30 days after portal closes.",
+      "items": [
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Create Detroit EITC Account ≥1 Week Before Spring 2027 Portal Opens",
+          "detail": "Verify your confirmation email early and keep a complete, accurate mailing address in your profile."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Age 17+, HS Diploma/GED & 1 Full Year HS Algebra",
+          "detail": "Request official transcript showing graduation date (or GED completion documentation) ready to upload in GAN PEF."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Complete Online App + Disability Form & Pay Fee ($50 Inside / $30 Res)",
+          "detail": "Watch email ≤30 days after portal closes for your GAN Human Resources PEF upload link."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Physical Social Security Card + Government Photo ID Ready for Test",
+          "detail": "Detroit EITC requires knowing SSN online and bringing your physical Social Security card + Photo ID to check into the exam."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "Letter of Recommendation Ready for GAN PEF Upload",
+          "detail": "FAQ confirms your 1-year selection list placement follows completion of aptitude test, PEF, and letter of recommendation."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "Resume, Construction/Electrical Work History & Tech Training Docs",
+          "detail": "Upload college transcripts, related classroom instruction, and employer work-history records via GAN PEF."
+        },
+        {
+          "tier": "cond",
+          "tag": "CONDITIONAL",
+          "title": "Military DD-214 & Program Commitment Check (2-Year Rule)",
+          "detail": "Upload DD-214 if veteran; verify program choice carefully (accepting one program triggers a 2-year cross-program lock)."
+        },
+        {
+          "tier": "opt",
+          "tag": "STUDY PREP",
+          "title": "GAN Testing Systems Study Guide + Free 60-Item GAN Battery",
+          "detail": "Detroit EITC links GAN Testing Systems’ study guide on detroiteitc.org/sample-test/—supplement with our free 5-area battery."
+        }
+      ]
+    },
+    "MA": {
+      "code": "MA",
+      "localName": "Greater Boston Local 103",
+      "triggerLabel": "Your individual PEF notice deadline (2027 cycle opens Jan 4–29, 2027):",
+      "windowDays": null,
+      "fixedWindowNote": "2027 application cycle runs Jan 4–29, 2027. Enter the personal PEF deadline from your JATC portal/email (not just the application open date) to export a reminder.",
+      "items": [
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Confirm Jan 4–29, 2027 Application Window & Residency",
+          "detail": "Verify Local 103 jurisdiction rules and monitor TradeSchool MESSAGES tab for mandatory email instructions."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "High School Diploma / GED & Official Prerequisite Records",
+          "detail": "Confirm current educational prerequisites directly on bostonjatc.com."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Complete Mandatory PEF Upload & Save 3-Hr Test Notice",
+          "detail": "Double-check every PDF scan; note there is no dexterity/pegboard test and individual test scores are not released."
+        },
+        {
+          "tier": "opt",
+          "tag": "FREE PREP",
+          "title": "Download Boston JATC’s Free Official Digital GAN Guide",
+          "detail": "Prioritize the official Local 103 digital guide once emailed to registered applicants."
+        },
+        {
+          "tier": "opt",
+          "tag": "FREE PREP",
+          "title": "Reserve a Seat in Free Local 103 In-Person Prep Classes",
+          "detail": "Check bostonjatc.com/current-applicants/ for Dorchester training center prep class dates."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "Documented Construction / Electrical Work History",
+          "detail": "Letters on employer letterhead or pay documentation supporting every job listed on your PEF."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "Vocational / Technical School Certificates & Transcripts",
+          "detail": "Massachusetts Ch. 74 vocational electrical transcripts, OSHA-10, and related trade credentials."
+        },
+        {
+          "tier": "cond",
+          "tag": "CONDITIONAL",
+          "title": "Reference Letters & Military DD-214 (if applicable)",
+          "detail": "Gather signed recommendations and DD-214 before your PEF submission deadline."
+        }
+      ]
+    },
+    "AZ": {
+      "code": "AZ",
+      "localName": "Phoenix Local 640 (PEJATC)",
+      "triggerLabel": "Your personal GAN PEF deadline (Inside Fall 2027 app due Feb 15, 2027):",
+      "windowDays": null,
+      "fixedWindowNote": "Inside Electrician Fall 2027 application deadline is Feb 15, 2027 @ 4:00 PM ($40 fee; 30d to finish once started). GAN PEF link typically arrives 1–3 weeks after TradeSchool approval—enter your exact GAN email deadline.",
+      "items": [
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Submit TradeSchool Application Before Feb 15, 2027 ($40 Fee)",
+          "detail": "Once started, complete all sections within 30 days (check spam/junk 1–3 weeks after approval for your GAN PEF email)."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Photo ID, Diploma/GED & Algebra Transcript (or Exemption)",
+          "detail": "2 semesters HS Algebra 1 & 2 passing, 1 college semester, or Tech Math—OR document >2,000 electrical hrs / 3+ yrs active-duty DD-214 exemption."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Submit Complete Mandatory PEF Before Portal Cutoff",
+          "detail": "Verify every PEF section and supporting attachment is submitted cleanly before exam scheduling."
+        },
+        {
+          "tier": "opt",
+          "tag": "SELF-STUDY",
+          "title": "Independent 5-Area GAN Study Plan Ready",
+          "detail": "Because PEJATC does not supply official study materials, complete all 5 sections of our free 60-item GAN Practice Battery."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "Employer Letters / Payroll Records for Electrical Hours",
+          "detail": "Official tax/payroll records or notarized employer letters to substantiate hours and PEF entries."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "OSHA-10, CPR/First Aid & Safety Certifications",
+          "detail": "Active cards scanned cleanly into PDF format."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "Trade School, Pre-Apprenticeship, or College Coursework",
+          "detail": "Transcripts or completion certificates for electrical, math, or mechanical courses."
+        },
+        {
+          "tier": "cond",
+          "tag": "CONDITIONAL",
+          "title": "Military Service DD-214 (if veteran — 3+ yrs exempts prereqs)",
+          "detail": "Member-4 copy ready to attach inside TradeSchool and GAN PEF portal."
+        }
+      ]
+    },
+    "OH": {
+      "code": "OH",
+      "localName": "Columbus Local 683 (The Electrical Trades Center)",
+      "triggerLabel": "Date you paid the $50 application fee (main steps list 60-day file window):",
+      "windowDays": 60,
+      "fixedWindowNote": "Main ETC steps state a 60-day completion window after paying the $50 fee (GAN email arrives within 2 weeks; note a lower section on the same page also references a 30-day online app window & 90-day test scheduling—verify active portal cutoff).",
+      "items": [
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Create Online Account & Pay $50 Application Fee (Starts 60-Day Clock)",
+          "detail": "All application steps, acknowledgments, and GAN PEF uploads must finish within 60 days."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Age 17+ (≤60d Before Graduation) / 18 to Hire & Birth Certificate Copy",
+          "detail": "Include copy of birth certificate and proof of legal right to work in the U.S."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "HS Diploma/GED + Algebra C or Above (or ETA Online Tech Math)",
+          "detail": "Official transcripts are NOT required for PEF—upload legible document copies directly via GAN PEF."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Watch for GAN HR Email (Within 2 Weeks) & Finish PEF Before Day 60",
+          "detail": "Have supporting PDFs ready before opening GAN PEF; bring Photo ID on test day (no late admittance)."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "Work History With Exact Hours per Employer",
+          "detail": "Substantiate hours worked at each employer for the combined 0–100 GAN + PEF ranking score."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "Post-Secondary, Trade School & Certificate Transcripts",
+          "detail": "Upload qualifying course transcripts and certificate program credentials."
+        },
+        {
+          "tier": "cond",
+          "tag": "CONDITIONAL",
+          "title": "Military Experience Documentation (if veteran)",
+          "detail": "Include service documentation inside the GAN PEF portal if applicable."
+        },
+        {
+          "tier": "opt",
+          "tag": "STUDY PREP",
+          "title": "GAN Aptitude Test Study Guide + Free 60-Item GAN Battery",
+          "detail": "Columbus ETC links ganhumanresources.com/study-guide-1—supplement with our free 5-area GAN battery."
+        }
+      ]
+    },
+    "IN": {
+      "code": "IN",
+      "localName": "Indianapolis Local 481 (Electrical Training Institute)",
+      "triggerLabel": "Date you received your qualified GAN Human Resources PEF email (14-day window):",
+      "windowDays": 14,
+      "fixedWindowNote": "14-day GAN Human Resources PEF window starts upon receiving your qualified email (missing closes your app & bars aptitude testing; official transcripts ONLY via sealed envelope or Parchment due within 30d; aptitude test vendor not explicitly named in FAQ).",
+      "items": [
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Create TradeSchool Account & Pay $50 Online Application Fee",
+          "detail": "Staff reviews new account requests within 1–2 business days; applications accepted year-round (up to 5 classes/yr)."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Age 17+, Valid Driver’s License & Proof of Citizenship",
+          "detail": "Verify identity documents match your TradeSchool profile before paying the $50 fee."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Official Transcripts ONLY Within 30 Days (Sealed Envelope or Parchment)",
+          "detail": "Must prove 1 full year of HS Algebra with C+ (or SkillsPrep.org Tech Math completion certificate)."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Complete GAN HR PEF Within Strict 14-Day Window (From Qualified Email)",
+          "detail": "Missing the 14-day PEF cutoff closes your application and disqualifies you from taking the aptitude test."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Upload ALL Supporting Docs to PEF (Zero Day-Of Interview Docs Allowed)",
+          "detail": "ETI will NOT accept resumes, rec letters, or documents at the oral interview—everything must be uploaded inside PEF."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "Recommendation Letter(s) (Highest-Scoring Single Letter Used)",
+          "detail": "Accepted from NECA contractor, IBEW member, construction contractor, teacher/school official, employer, mentor, or community member."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "Substantiated Work & Education Documentation",
+          "detail": "Upload employer/school proofs matching every PEF entry—only documented experience receives credit."
+        },
+        {
+          "tier": "opt",
+          "tag": "STUDY PREP",
+          "title": "Official Aptitude Study Guide + Free 60-Item GAN Battery",
+          "detail": "Review ETI’s linked study guide on eti-indy.org/faq/ alongside our free 5-area GAN Practice Battery."
+        }
+      ]
+    },
+    "OR": {
+      "code": "OR",
+      "localName": "Portland Local 48 (NIETC)",
+      "triggerLabel": "Your applicant-specific PEF deadline (takes precedence over Jan 4–8, 2027 app window):",
+      "windowDays": null,
+      "fixedWindowNote": "Your applicant-specific PEF instructions always take precedence over generic dates (online window is Jan 4 12:01 am – Jan 8, 2027 4:00 pm; PEF must finish BEFORE test scheduling).",
+      "items": [
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Apply Inside Jan 4–8, 2027 Online Window ($60 or Waiver)",
+          "detail": "Window opens Jan 4 (12:01 am) and closes Jan 8, 2027 (4:00 pm)—distinct from your individual PEF deadline. Request waiver (<185% poverty / SNAP) via applications@nietc.org BEFORE starting."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Transcripts Ready (Unofficial OK for PEF · Unlocked PDFs w/ Name)",
+          "detail": "Every document must display your name; unofficial transcripts accepted for PEF; foreign transcripts need translation; password-protected PDFs rejected."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Complete Applicant-Specific PEF BEFORE Test Scheduling",
+          "detail": "NIETC only schedules your GAN aptitude exam after qualifying application + PEF submission (note: once ranked, you cannot reapply for 2 years)."
+        },
+        {
+          "tier": "opt",
+          "tag": "FREE PREP",
+          "title": "Check NIETC’s Free Aptitude Test Prep Course & Monthly Workshops",
+          "detail": "Review nietc.org for active Aptitude Test Prep dates & 2nd-week monthly virtual portfolio workshops alongside our 60-item GAN Practice Battery."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "Work Experience Proof (Pay Stub / Employer Letter / W-2+Stub / 1099)",
+          "detail": "Submit ONE: year-end pay stub showing total hours, employer letter (hours/job type/contact), W-2 + pay stub (W-2 alone capped at 1,000 hrs), or 1099."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "Up to 3 Recommendation Letters (Only Highest-Scoring Used)",
+          "detail": "NIETC accepts up to 3 optional recommendation letters and scores only your strongest single letter."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "Pre-Apprenticeship Certificates & Safety Cards",
+          "detail": "Pre-apprenticeship certifications (Constructing Hope, Oregon Tradeswomen, POIC) & unlocked safety PDFs."
+        },
+        {
+          "tier": "cond",
+          "tag": "CONDITIONAL",
+          "title": "Military Veteran Documentation (DD-214 / NGB Form 22, if veteran)",
+          "detail": "Prepare DD-214, NGB Form 22, or current service documentation as an unlocked PDF."
+        }
+      ]
+    },
+    "IL": {
+      "code": "IL",
+      "localName": "Chicago Local 134 (IN-Tech / EJATT)",
+      "triggerLabel": "Target Visit 2 date (Wed 9–11 AM; cycle open through Feb 2027):",
+      "windowDays": null,
+      "fixedWindowNote": "In-person registration runs Wednesdays 9–11 AM in Alsip, IL through Feb 2027 (for March 2027 test → July & Oct 2027 classes). Visit 2 must be a separate day after Visit 1.",
+      "items": [
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Plan Two Separate Wednesday Visits (9–11 AM, Open Thru Feb 2027)",
+          "detail": "Local 134 prohibits same-day returns—complete both visits on or before Feb 2027 to qualify for the March 2027 test."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Valid Driver’s License & Proof of Age / Residency",
+          "detail": "Bring original unexpired ID and exact documents specified on ejatt.com."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Official High School Diploma / GED & Sealed Transcripts",
+          "detail": "Verify current math/transcript requirements in the official IN-Tech FAQ before Visit 1."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Pick Up Official Local 134 Study Guide on Visit 2",
+          "detail": "The official study guide and test-date letter are issued during your second registration visit."
+        },
+        {
+          "tier": "req",
+          "tag": "REQUIRED",
+          "title": "Verify March 2027 Exam Date, Calculator Ban & Check-In Rules",
+          "detail": "Confirm exact test-center check-in time and materials allowed on your Visit 2 letter."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "Personal Experience Form (PEF) Supporting Letters",
+          "detail": "Employer letters verifying electrical, construction, or related technical work experience."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "Trade School, Pre-Apprenticeship, or Jumpstart Proofs",
+          "detail": "Certificates or official completion notices for Local 134 Jumpstart or accredited trade programs."
+        },
+        {
+          "tier": "opt",
+          "tag": "SCORED IF HELD",
+          "title": "Safety & Technical Credentials (OSHA-10, Certifications)",
+          "detail": "Bring clean copies of current certifications for PEF documentation."
+        }
+      ]
+    }
+  }
+}

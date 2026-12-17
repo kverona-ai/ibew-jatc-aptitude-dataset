@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this open dataset or reference utilities, please cite this release."
+title: "IBEW & JATC Apprenticeship Aptitude Test Provider Dataset & Reference Toolkit"
+version: "21.0.0"
+date-released: "2026-12-17"
+license: "MIT"
+url: "https://elecprep.com/state-jatc-requirements"
+repository-code: "https://github.com/kverona-ai/ibew-jatc-aptitude-dataset"
+authors:
+  - name: "kverona LLC"
+    website: "https://elecprep.com"
+abstract: >-
+  Open primary-source dataset (18 verified US IBEW / JATC locals across 19 official
+  recruitment jurisdictions/notices, checked December 16, 2026) implementing 4-tier
+  evidence separation across Exam Provider, Published Subjects, and PEF Administrator,
+  plus zero-dependency ES modules for DST-safe UTC PEF deadline calculation and 2D
+  Cartesian paper-folding SVG verification.
