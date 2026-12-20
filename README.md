@@ -1,10 +1,12 @@
-# IBEW & JATC Apprenticeship Aptitude Dataset & Reference Toolkit (`v21`)
+# IBEW & JATC Apprenticeship Aptitude Dataset & Reference Toolkit (`v24`)
 
 Open MIT-licensed primary-source dataset and zero-dependency ES module toolkit cataloging **US electrical apprenticeship aptitude exam providers, published test subjects, Personal Experience Form (PEF) deadlines, and verification math** powering **[ElecPrep](https://elecprep.com/)**.
 
 - **Interactive Practice Simulator (Free, Zero Signup):** [https://elecprep.com/](https://elecprep.com/)
+- **Interactive Score & Local Cutoff Calculator (All 18 Verified Locals):** [https://elecprep.com/ibew-aptitude-score-calculator](https://elecprep.com/ibew-aptitude-score-calculator)
 - **50-State IBEW & JATC Directory:** [https://elecprep.com/state-jatc-requirements](https://elecprep.com/state-jatc-requirements)
 - **GAN Aptitude Practice Battery (60 Free Qs) & 12-Local PEF Guide:** [https://elecprep.com/gan-aptitude-test](https://elecprep.com/gan-aptitude-test)
+- **NJATC / ETA / AIR Exam Blueprint:** [https://elecprep.com/njatc-aptitude-test](https://elecprep.com/njatc-aptitude-test)
 - **Editorial Methodology & Automated QA Ledger:** [https://elecprep.com/about#methodology](https://elecprep.com/about#methodology)
 
 > **Independent Disclaimer:** Maintained by **kverona LLC** (United States). This open dataset and ElecPrep are independent educational resources and are **not** affiliated with, endorsed by, or sponsored by the IBEW, NECA, local JATC committees, GAN Human Resources, or the Electrical Training Alliance (ETA). All records reflect internal primary-source checks conducted on **December 16, 2026**—always confirm active rules directly with your local JATC before applying.
@@ -24,10 +26,10 @@ To prevent vendor over-attribution, this dataset reports **18 distinct verified 
 
 | Evidence Tier | Distinct Locals | Official Notices | Included Locals (Verified Dec 16, 2026) |
 | :--- | :---: | :---: | :--- |
-| **Tier 1 — Confirmed Traditional ETA / AIR** | 5 | 6 | Houston 716, NY Local 3 (Greater NYC + Westchester-Fairfield), Baltimore 24, Cleveland 38, Las Vegas 357 |
-| **Tier 2 — Published Algebra & Reading (Vendor Unnamed)** | 1 | 1 | San Jose 332 (ETASV) |
-| **Tier 3 — Confirmed GAN Aptitude Battery + PEF** | 10 | 10 | Los Angeles 11, Dallas 20, Washington DC 26, Denver 68, Boston 103, Phoenix 640, Portland 48, Minneapolis 292, Columbus 683, Detroit 58 |
-| **Tier 4 — Confirmed PEF / Unspecified Exam Vendor** | 2 | 2 | Indianapolis 481 (GAN HR PEF), Chicago 134 (Local PEF) |
+| **Tier 1 — Confirmed Traditional ETA / AIR** | 5 | 6 | [Houston 716](https://elecprep.com/ibew-local-716-aptitude-test), [NY Local 3](https://elecprep.com/ibew-local-3-aptitude-test) (Greater NYC + Westchester-Fairfield), [Baltimore 24](https://elecprep.com/ibew-local-24-aptitude-test), [Cleveland 38](https://elecprep.com/ibew-local-38-aptitude-test), [Las Vegas 357](https://elecprep.com/ibew-local-357-aptitude-test) |
+| **Tier 2 — Published Algebra & Reading (Vendor Unnamed)** | 1 | 1 | [San Jose 332 (ETASV)](https://elecprep.com/ibew-local-332-aptitude-test) |
+| **Tier 3 — Confirmed GAN Aptitude Battery + PEF** | 10 | 10 | [Los Angeles 11](https://elecprep.com/ibew-local-11-aptitude-test), [Dallas 20](https://elecprep.com/ibew-local-20-aptitude-test), [Washington DC 26](https://elecprep.com/ibew-local-26-aptitude-test), [Denver 68](https://elecprep.com/ibew-local-68-aptitude-test), [Boston 103](https://elecprep.com/ibew-local-103-aptitude-test), [Phoenix 640](https://elecprep.com/ibew-local-640-aptitude-test), [Portland 48](https://elecprep.com/ibew-local-48-aptitude-test), [Minneapolis 292](https://elecprep.com/ibew-local-292-aptitude-test), [Columbus 683](https://elecprep.com/ibew-local-683-aptitude-test), [Detroit 58](https://elecprep.com/ibew-local-58-aptitude-test) |
+| **Tier 4 — Confirmed PEF / Unspecified Exam Vendor** | 2 | 2 | [Indianapolis 481 (GAN HR PEF)](https://elecprep.com/ibew-local-481-aptitude-test), [Chicago 134 (Local PEF)](https://elecprep.com/ibew-local-134-aptitude-test) |
 | **Total Internally Verified Primary Sources** | **18** | **19** | Machine-readable JSON & CSV in [`data/`](./data) |
 
 ---
