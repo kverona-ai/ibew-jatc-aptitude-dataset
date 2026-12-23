@@ -1,15 +1,15 @@
-# IBEW & JATC Apprenticeship Aptitude Dataset & Reference Toolkit (`v24`)
+# IBEW & JATC Apprenticeship Aptitude Dataset & Reference Toolkit (`v25`)
 
-Open MIT-licensed primary-source dataset and zero-dependency ES module toolkit cataloging **US electrical apprenticeship aptitude exam providers, published test subjects, Personal Experience Form (PEF) deadlines, and verification math** powering **[ElecPrep](https://elecprep.com/)**.
+Open MIT-licensed primary-source dataset and zero-dependency ES module toolkit cataloging **US electrical apprenticeship aptitude exam providers, published test subjects, Personal Experience Form (PEF) deadlines, and verification math** powering **[ElecPrep](https://elecprep.com/)** (303 unique free worked practice items including our 180-item 5-area GAN Practice Bank across 3×60 sets & 72 original CAD SVGs).
 
 - **Interactive Practice Simulator (Free, Zero Signup):** [https://elecprep.com/](https://elecprep.com/)
-- **Interactive Score & Local Cutoff Calculator (All 18 Verified Locals):** [https://elecprep.com/ibew-aptitude-score-calculator](https://elecprep.com/ibew-aptitude-score-calculator)
+- **Interactive Dual-Section Score & Local Cutoff Calculator (All 18 Verified Locals):** [https://elecprep.com/ibew-aptitude-score-calculator](https://elecprep.com/ibew-aptitude-score-calculator)
 - **50-State IBEW & JATC Directory:** [https://elecprep.com/state-jatc-requirements](https://elecprep.com/state-jatc-requirements)
-- **GAN Aptitude Practice Battery (60 Free Qs) & 12-Local PEF Guide:** [https://elecprep.com/gan-aptitude-test](https://elecprep.com/gan-aptitude-test)
+- **GAN Aptitude Practice Bank (180 Free Qs · 3×60 Sets · 72 SVGs) & 12-Local PEF Guide:** [https://elecprep.com/gan-aptitude-test](https://elecprep.com/gan-aptitude-test)
 - **NJATC / ETA / AIR Exam Blueprint:** [https://elecprep.com/njatc-aptitude-test](https://elecprep.com/njatc-aptitude-test)
 - **Editorial Methodology & Automated QA Ledger:** [https://elecprep.com/about#methodology](https://elecprep.com/about#methodology)
 
-> **Independent Disclaimer:** Maintained by **kverona LLC** (United States). This open dataset and ElecPrep are independent educational resources and are **not** affiliated with, endorsed by, or sponsored by the IBEW, NECA, local JATC committees, GAN Human Resources, or the Electrical Training Alliance (ETA). All records reflect internal primary-source checks conducted on **December 16, 2026**—always confirm active rules directly with your local JATC before applying.
+> **Independent Disclaimer:** Maintained by **kverona LLC** (United States). This open dataset and ElecPrep are independent educational resources and are **not** affiliated with, endorsed by, or sponsored by the IBEW, NECA, local JATC committees, GAN Human Resources, or the Electrical Training Alliance (ETA). Initial full 18-local sweep conducted **December 16, 2026**; San Jose Local 332 (ETASV 2027 7-date Application Calendar PDF), Phoenix Local 640 (MST timezone & non-refundable fee), and Indianapolis Local 481 (qualified-email vs. GAN HR PEF-link trigger reconciliation) re-verified **December 23, 2026**—always confirm active rules directly with your local JATC before applying.
 
 ---
 
@@ -24,7 +24,7 @@ Across US electrical apprenticeship jurisdictions, many prep sites conflate **cu
 
 To prevent vendor over-attribution, this dataset reports **18 distinct verified IBEW locals across 19 official recruitment jurisdictions/notices** under **4 explicit evidence tiers**:
 
-| Evidence Tier | Distinct Locals | Official Notices | Included Locals (Verified Dec 16, 2026) |
+| Evidence Tier | Distinct Locals | Official Notices | Included Locals (Verified Dec 16 & Re-Verified Dec 23, 2026) |
 | :--- | :---: | :---: | :--- |
 | **Tier 1 — Confirmed Traditional ETA / AIR** | 5 | 6 | [Houston 716](https://elecprep.com/ibew-local-716-aptitude-test), [NY Local 3](https://elecprep.com/ibew-local-3-aptitude-test) (Greater NYC + Westchester-Fairfield), [Baltimore 24](https://elecprep.com/ibew-local-24-aptitude-test), [Cleveland 38](https://elecprep.com/ibew-local-38-aptitude-test), [Las Vegas 357](https://elecprep.com/ibew-local-357-aptitude-test) |
 | **Tier 2 — Published Algebra & Reading (Vendor Unnamed)** | 1 | 1 | [San Jose 332 (ETASV)](https://elecprep.com/ibew-local-332-aptitude-test) |

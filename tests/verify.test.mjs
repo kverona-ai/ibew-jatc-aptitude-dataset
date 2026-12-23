@@ -17,8 +17,17 @@ test('verified-locals.json matches 4-tier evidence counts (18 locals / 19 notice
   for (const r of localsData.records) {
     byTier[r.evidence_tier] = (byTier[r.evidence_tier] || 0) + 1;
     assert.ok(r.primary_source_urls.length >= 1, `Missing source URL for ${r.id}`);
-    assert.equal(r.verified_date, '2026-12-16');
+    assert.ok(['2026-12-16', '2026-12-23'].includes(r.verified_date), `Unexpected verified_date ${r.verified_date} for ${r.id}`);
   }
+  const l332 = localsData.records.find((r) => r.id === 'local-332-san-jose');
+  assert.equal(l332.verified_date, '2026-12-23');
+  assert.ok(l332.key_rules_and_deadlines.includes('November 1, 2027'));
+  const l640 = localsData.records.find((r) => r.id === 'local-640-phoenix');
+  assert.equal(l640.verified_date, '2026-12-23');
+  assert.ok(l640.key_rules_and_deadlines.includes('4:00 PM MST'));
+  const l481 = localsData.records.find((r) => r.id === 'local-481-indianapolis');
+  assert.equal(l481.verified_date, '2026-12-23');
+  assert.ok(l481.key_rules_and_deadlines.includes('PEF trigger reconciliation'));
   assert.equal(byTier.tier_1_confirmed_eta_air, 6);
   assert.equal(byTier.tier_2_published_subjects_vendor_unnamed, 1);
   assert.equal(byTier.tier_3_confirmed_gan_aptitude, 10);
@@ -59,11 +68,14 @@ test('computePefDeadline and buildPefIcs separate [ESTIMATE] from GOVERNING OFFI
   assert.equal(calc.isEstimate, true);
 
   const ics = buildPefIcs(tx, '2027-03-01', '20261217T000000Z');
-  assert.ok(ics.includes('DTSTART;VALUE=DATE:20270315'));
-  assert.ok(ics.includes('DTEND;VALUE=DATE:20270316'));
-  assert.ok(ics.includes('[ESTIMATE] Dallas–Fort Worth Local 20'));
-  assert.ok(ics.includes('GOVERNING OFFICIAL RULE:'));
-  assert.equal((ics.match(/BEGIN:VALARM/g) || []).length, 3);
+  const unfolded = ics.replace(/\r\n /g, '');
+  assert.ok(unfolded.includes('DTSTART;VALUE=DATE:20270315'));
+  assert.ok(unfolded.includes('DTEND;VALUE=DATE:20270316'));
+  assert.ok(unfolded.includes('[ESTIMATE] Dallas–Fort Worth Local 20'));
+  assert.ok(unfolded.includes('GOVERNING OFFICIAL RULE:'));
+  assert.equal((unfolded.match(/BEGIN:VALARM/g) || []).length, 3);
+  const maxLineLen = Math.max(...ics.split('\r\n').map((l) => l.length));
+  assert.ok(maxLineLen <= 75, `RFC 5545 line folding exceeded 75 chars: ${maxLineLen}`);
 });
 
 test('2D Cartesian paper-folding reflection matches ElecPrep worked audit proof', () => {

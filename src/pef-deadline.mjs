@@ -85,6 +85,21 @@ export function escapeIcsText(value) {
 }
 
 /**
+ * Fold long RFC 5545 lines to <= 72 characters using CRLF + single space continuation.
+ * @param {string} line
+ * @returns {string}
+ */
+export function foldIcsLine(line) {
+  const s = String(line ?? '');
+  if (s.length <= 72) return s;
+  const parts = [];
+  for (let i = 0; i < s.length; i += i === 0 ? 72 : 71) {
+    parts.push((i === 0 ? '' : ' ') + s.slice(i, i + (i === 0 ? 72 : 71)));
+  }
+  return parts.join('\r\n');
+}
+
+/**
  * Generate an all-day RFC 5545 .ics calendar reminder with explicit [ESTIMATE] vs.
  * GOVERNING OFFICIAL RULE separation and 7d / 3d / 1d VALARM triggers.
  *
@@ -103,12 +118,13 @@ export function buildPefIcs(localConfig, triggerIso, dtStampUtc) {
   const stamp = dtStampUtc || (new Date().toISOString().replace(/[-:]/g, '').slice(0, 15) + 'Z');
   const code = String(localConfig.code || 'local').toLowerCase();
   const summary = `[ESTIMATE] ${localConfig.localName} — PEF Cutoff (Verify Official Portal)`;
-  const desc = `ESTIMATED CALENDAR DATE ONLY (NOT AN OFFICIAL JATC PORTAL DEADLINE) — ${localConfig.localName}. GOVERNING OFFICIAL RULE: ${localConfig.fixedWindowNote} Always verify exact cutoff date, hour, and timezone directly on your official JATC notice.`;
+  const tzNote = localConfig.tz ? ` Timezone: ${localConfig.tz}.` : '';
+  const desc = `ESTIMATED CALENDAR DATE ONLY (NOT AN OFFICIAL JATC PORTAL DEADLINE) — ${localConfig.localName}.${tzNote} GOVERNING OFFICIAL RULE: ${localConfig.fixedWindowNote} Always verify exact cutoff date, hour, and timezone directly on your official JATC notice.`;
 
-  return [
+  const lines = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//ElecPrep//PEF Deadline Tracker//EN',
+    'PRODID:-//ElecPrep//PEF Deadline Tracker v25//EN',
     'CALSCALE:GREGORIAN',
     'BEGIN:VEVENT',
     `UID:elecprep-pef-${code}-${dtStart}@elecprep.com`,
@@ -116,7 +132,10 @@ export function buildPefIcs(localConfig, triggerIso, dtStampUtc) {
     `DTSTART;VALUE=DATE:${dtStart}`,
     `DTEND;VALUE=DATE:${dtEnd}`,
     `SUMMARY:${escapeIcsText(summary)}`,
-    `DESCRIPTION:${escapeIcsText(desc)}`,
+    `DESCRIPTION:${escapeIcsText(desc)}`
+  ];
+  if (localConfig.govUrl) lines.push(`URL:${localConfig.govUrl}`);
+  lines.push(
     'BEGIN:VALARM',
     'TRIGGER:-P7D',
     'ACTION:DISPLAY',
@@ -133,7 +152,7 @@ export function buildPefIcs(localConfig, triggerIso, dtStampUtc) {
     `DESCRIPTION:${escapeIcsText('1 day left — ' + summary)}`,
     'END:VALARM',
     'END:VEVENT',
-    'END:VCALENDAR',
-    ''
-  ].join('\r\n');
+    'END:VCALENDAR'
+  );
+  return lines.map(foldIcsLine).join('\r\n') + '\r\n';
 }

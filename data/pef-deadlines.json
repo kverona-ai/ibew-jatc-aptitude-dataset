@@ -225,7 +225,7 @@
         {
           "tier": "opt",
           "tag": "OPTIONAL ($20)",
-          "title": "Official GAN Study Guide ($20) + Free 60-Item GAN Battery",
+          "title": "Official GAN Study Guide ($20) + Free 180-Item GAN Bank",
           "detail": "DJEATC links GAN Human Resources’ $20 digital study guide; pair with our free 60-item 5-area GAN Practice Battery."
         },
         {
@@ -288,7 +288,7 @@
         {
           "tier": "opt",
           "tag": "STUDY PREP",
-          "title": "Review GAN Human Resources Study Guide + Free 60-Item GAN Battery",
+          "title": "Review GAN Human Resources Study Guide + Free 180-Item GAN Bank",
           "detail": "Pair the official GAN HR study guide recommended by Local 292 with our free 5-area GAN Practice Battery."
         }
       ]
@@ -345,7 +345,7 @@
         {
           "tier": "opt",
           "tag": "STUDY PREP",
-          "title": "GAN Testing Systems Study Guide + Free 60-Item GAN Battery",
+          "title": "GAN Testing Systems Study Guide + Free 180-Item GAN Bank",
           "detail": "Detroit EITC links GAN Testing Systems’ study guide on detroiteitc.org/sample-test/—supplement with our free 5-area battery."
         }
       ]
@@ -410,14 +410,14 @@
     "AZ": {
       "code": "AZ",
       "localName": "Phoenix Local 640 (PEJATC)",
-      "triggerLabel": "Your personal GAN PEF deadline (Inside Fall 2027 app due Feb 15, 2027):",
+      "triggerLabel": "Your personal GAN PEF deadline (Inside Fall 2027 app due Feb 15, 2027 @ 4 PM MST):",
       "windowDays": null,
-      "fixedWindowNote": "Inside Electrician Fall 2027 application deadline is Feb 15, 2027 @ 4:00 PM ($40 fee; 30d to finish once started). GAN PEF link typically arrives 1–3 weeks after TradeSchool approval—enter your exact GAN email deadline.",
+      "fixedWindowNote": "Three separate deadlines: (1) Inside Electrician Fall 2027 app closes Feb 15, 2027 @ 4:00 PM MST (UTC-7, no DST; $40 non-refundable fee); (2) 30d to finish once started; (3) individual GAN PEF link emailed 1-3 weeks after approval—enter your exact GAN email deadline.",
       "items": [
         {
           "tier": "req",
           "tag": "REQUIRED",
-          "title": "Submit TradeSchool Application Before Feb 15, 2027 ($40 Fee)",
+          "title": "Submit TradeSchool Application Before Feb 15, 2027 @ 4 PM MST ($40 Non-Refundable)",
           "detail": "Once started, complete all sections within 30 days (check spam/junk 1–3 weeks after approval for your GAN PEF email)."
         },
         {
@@ -436,7 +436,7 @@
           "tier": "opt",
           "tag": "SELF-STUDY",
           "title": "Independent 5-Area GAN Study Plan Ready",
-          "detail": "Because PEJATC does not supply official study materials, complete all 5 sections of our free 60-item GAN Practice Battery."
+          "detail": "Because PEJATC does not supply official study materials, complete all 5 sections of ElecPrep free 180-item GAN Practice Bank (3x60 sets)."
         },
         {
           "tier": "opt",
@@ -462,7 +462,9 @@
           "title": "Military Service DD-214 (if veteran — 3+ yrs exempts prereqs)",
           "detail": "Member-4 copy ready to attach inside TradeSchool and GAN PEF portal."
         }
-      ]
+      ],
+      "tz": "America/Phoenix (MST, UTC-7, no DST)",
+      "govUrl": "https://pejatc.org/how-to-apply/"
     },
     "OH": {
       "code": "OH",
@@ -516,7 +518,7 @@
         {
           "tier": "opt",
           "tag": "STUDY PREP",
-          "title": "GAN Aptitude Test Study Guide + Free 60-Item GAN Battery",
+          "title": "GAN Aptitude Test Study Guide + Free 180-Item GAN Bank",
           "detail": "Columbus ETC links ganhumanresources.com/study-guide-1—supplement with our free 5-area GAN battery."
         }
       ]
@@ -524,9 +526,9 @@
     "IN": {
       "code": "IN",
       "localName": "Indianapolis Local 481 (Electrical Training Institute)",
-      "triggerLabel": "Date you received your qualified GAN Human Resources PEF email (14-day window):",
+      "triggerLabel": "Date of EARLIER email (ETI qualified email OR GAN HR PEF link email — 14-day window):",
       "windowDays": 14,
-      "fixedWindowNote": "14-day GAN Human Resources PEF window starts upon receiving your qualified email (missing closes your app & bars aptitude testing; official transcripts ONLY via sealed envelope or Parchment due within 30d; aptitude test vendor not explicitly named in FAQ).",
+      "fixedWindowNote": "PEF Trigger Reconciliation: ETI application-process page states 14 days from receiving your qualified email, while ETI FAQ states 14 days from the GAN Human Resources email with your PEF sign-in link—do not assume both arrive simultaneously; count from the earlier date (missing closes app & bars testing; official transcripts ONLY via sealed envelope or Parchment due within 30d).",
       "items": [
         {
           "tier": "req",
@@ -549,7 +551,7 @@
         {
           "tier": "req",
           "tag": "REQUIRED",
-          "title": "Complete GAN HR PEF Within Strict 14-Day Window (From Qualified Email)",
+          "title": "Complete GAN HR PEF Within Strict 14-Day Window (Track Earlier Email)",
           "detail": "Missing the 14-day PEF cutoff closes your application and disqualifies you from taking the aptitude test."
         },
         {
@@ -573,10 +575,12 @@
         {
           "tier": "opt",
           "tag": "STUDY PREP",
-          "title": "Official Aptitude Study Guide + Free 60-Item GAN Battery",
-          "detail": "Review ETI’s linked study guide on eti-indy.org/faq/ alongside our free 5-area GAN Practice Battery."
+          "title": "Official ETI FAQ Study Guide First + Free 180-Item GAN Bank",
+          "detail": "Review ETI official FAQ linked study guide on eti-indy.org/faq/ first before pairing with ElecPrep free 180-item 5-area GAN Practice Bank."
         }
-      ]
+      ],
+      "tz": "America/Indiana/Indianapolis (ET)",
+      "govUrl": "https://eti-indy.org/application-process2/"
     },
     "OR": {
       "code": "OR",
@@ -607,7 +611,7 @@
           "tier": "opt",
           "tag": "FREE PREP",
           "title": "Check NIETC’s Free Aptitude Test Prep Course & Monthly Workshops",
-          "detail": "Review nietc.org for active Aptitude Test Prep dates & 2nd-week monthly virtual portfolio workshops alongside our 60-item GAN Practice Battery."
+          "detail": "Review nietc.org for active Aptitude Test Prep dates & 2nd-week monthly virtual portfolio workshops alongside our 180-item GAN Practice Bank (3x60 sets)."
         },
         {
           "tier": "opt",

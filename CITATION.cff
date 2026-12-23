@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this open dataset or reference utilities, please cite this release."
 title: "IBEW & JATC Apprenticeship Aptitude Test Provider Dataset & Reference Toolkit"
-version: "21.0.0"
-date-released: "2026-12-17"
+version: "25.0.0"
+date-released: "2026-12-23"
 license: "MIT"
 url: "https://elecprep.com/state-jatc-requirements"
 repository-code: "https://github.com/kverona-ai/ibew-jatc-aptitude-dataset"

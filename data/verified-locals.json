@@ -180,12 +180,14 @@
       "selection_process": "Oral interview; applications remain on file up to 2 years",
       "application_fee_usd": null,
       "fee_payment_note": "No class tuition (estimated ~$430/yr books & ~$500 tools)",
-      "key_rules_and_deadlines": "Applications open first 3 days of month only. Updated Official Transcript Procedure effective Dec 1, 2026: upload official Registrar-signed transcript directly to Step #7 (or email transcripts@etasv.org / Parchment); Integrated Math 1-3 / Common Core 1-3 requires written district clarification confirming Algebra. 4,000+ C-10 hours exempt HS/math prereqs; veterans with DD-214 + 2-yr electrical-MOS tech school bypass aptitude test to oral interview.",
-      "cycle_status_as_of_audit": "Monthly (days 1-3)",
+      "key_rules_and_deadlines": "ETASV official 2027 Application Dates PDF opens at 8:00 AM PT on 7 scheduled dates ONLY: March 1, April 1, June 1, July 1, September 1, October 1, and November 1, 2027 (3 days to complete once created). Aptitude test ~1-3 months after qualifying; oral interview ~1-3 months after passing. Official Registrar-signed transcript uploaded to Step #7 (or transcripts@etasv.org / Parchment; HS diploma waived if graduation date appears on official transcript; Integrated/Common Core Math requires written district clarification). 4,000+ C-10 hours exempt HS/math prereqs; qualifying veterans with DD-214 + 2-yr electrical-MOS tech school bypass aptitude test.",
+      "cycle_status_as_of_audit": "7 scheduled 2027 dates (8:00 AM PT · 3-day window)",
       "primary_source_urls": [
-        "https://www.etasv.org/inside-commercial-wireman"
+        "https://www.etasv.org/inside-commercial-wireman",
+        "https://www.etasv.org/_files/ugd/ff03b5_1df2d84b18d4428c84761c70d17f6301.pdf",
+        "https://www.etasv.org/study-resources"
       ],
-      "verified_date": "2026-12-16"
+      "verified_date": "2026-12-23"
     },
     {
       "id": "local-11-los-angeles",
@@ -302,13 +304,13 @@
       "pef_administrator": "Mandatory GAN PEF (replaces oral interview)",
       "selection_process": "GAN Aptitude + mandatory PEF",
       "application_fee_usd": 40,
-      "fee_payment_note": "$40 fee; PEJATC does not supply official study materials",
-      "key_rules_and_deadlines": "Fall 2027 deadline February 15, 2027 @ 4:00 PM; 30 days to complete once started. Over 2,000 documented electrical hours OR 3+ years active-duty DD-214 exempts HS/algebra prerequisites.",
-      "cycle_status_as_of_audit": "Fall 2027 deadline Feb 15, 2027",
+      "fee_payment_note": "$40 non-refundable fee; PEJATC does not supply official study materials",
+      "key_rules_and_deadlines": "Three separate deadlines: (1) Inside Electrician Fall 2027 application window closes Feb 15, 2027 @ 4:00 PM MST (UTC-7, Arizona Time; $40 non-refundable fee); (2) 30 days to complete once started; (3) individual GAN PEF email deadline sent 1-3 weeks after TradeSchool approval. Over 2,000 documented electrical hours OR 3+ years honorable active-duty DD-214 exempts HS/algebra prerequisites.",
+      "cycle_status_as_of_audit": "Fall 2027 deadline Feb 15, 2027 @ 4:00 PM MST (UTC-7)",
       "primary_source_urls": [
         "https://pejatc.org/how-to-apply/"
       ],
-      "verified_date": "2026-12-16"
+      "verified_date": "2026-12-23"
     },
     {
       "id": "local-48-portland",
@@ -407,13 +409,13 @@
       "selection_process": "Aptitude test (no minimum score) + GAN PEF + top-scoring candidates invited to oral panel interview",
       "application_fee_usd": 50,
       "fee_payment_note": "$50 TradeSchool fee (up to 5 classes/year)",
-      "key_rules_and_deadlines": "Strict 14-day GAN PEF window from qualified email (missing closes app & bars testing). Official transcripts ONLY (sealed HS envelope or Parchment) within 30 days. NO documents accepted day of interview; highest-scoring recommendation letter used.",
+      "key_rules_and_deadlines": "Strict 14-day GAN Human Resources PEF window (PEF trigger reconciliation: ETI application-process page states within 14 days of receiving your qualified email, while ETI FAQ states 14 days from the GAN Human Resources PEF-link email—do not assume both arrive simultaneously; treat the earlier date as controlling; missing closes app & bars testing). Official transcripts ONLY (sealed HS envelope or Parchment) within 30 days. NO documents accepted day of interview; highest-scoring rec letter used. ETI FAQ links an official third-party aptitude study guide.",
       "cycle_status_as_of_audit": "Rolling year-round TradeSchool app",
       "primary_source_urls": [
         "https://eti-indy.org/application-process2/",
         "https://eti-indy.org/faq/"
       ],
-      "verified_date": "2026-12-16"
+      "verified_date": "2026-12-23"
     },
     {
       "id": "local-134-chicago",
