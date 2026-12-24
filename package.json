@@ -1,6 +1,6 @@
 {
   "name": "ibew-jatc-aptitude-dataset",
-  "version": "25.0.0",
+  "version": "25.0.1",
   "description": "Open primary-source dataset of US IBEW / JATC apprenticeship aptitude test providers, 4-tier evidence taxonomy, 12-local PEF rules, DST-safe UTC deadline/.ics calculator, and 2D paper-folding reflection verifier.",
   "type": "module",
   "main": "./src/index.mjs",
