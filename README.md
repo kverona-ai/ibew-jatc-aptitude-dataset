@@ -1,6 +1,11 @@
 # IBEW & JATC Apprenticeship Aptitude Dataset & Reference Toolkit (`v25`)
 
-Open MIT-licensed primary-source dataset and zero-dependency ES module toolkit cataloging **US electrical apprenticeship aptitude exam providers, published test subjects, Personal Experience Form (PEF) deadlines, and verification math** powering **[ElecPrep](https://elecprep.com/)** (303 unique free worked practice items including our 180-item 5-area GAN Practice Bank across 3×60 sets & 72 original CAD SVGs).
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25603266.svg)](https://doi.org/10.5281/zenodo.25603266) [![Dataset on HF](https://huggingface.co/datasets/huggingface/badges/resolve/main/dataset-on-hf-sm.svg)](https://huggingface.co/datasets/willzero200/ibew-jatc-aptitude-dataset) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+
+Open MIT-licensed primary-source dataset and zero-dependency ES module toolkit cataloging **US electrical apprenticeship aptitude exam providers, published test subjects, Personal Experience Form (PEF) deadlines, and verification math** powering **[ElecPrep](https://elecprep.com/)** (303+ unique free worked practice items including our 180-item 5-area GAN Practice Bank across 3×60 sets & 72+ original CAD SVGs).
+
+- **Permanent Zenodo Archive (Concept DOI — always latest):** [https://doi.org/10.5281/zenodo.25603266](https://doi.org/10.5281/zenodo.25603266) (`v25.0.1` snapshot: [10.5281/zenodo.25603267](https://doi.org/10.5281/zenodo.25603267))
+- **Hugging Face Dataset Mirror:** [https://huggingface.co/datasets/willzero200/ibew-jatc-aptitude-dataset](https://huggingface.co/datasets/willzero200/ibew-jatc-aptitude-dataset)
 
 - **Interactive Practice Simulator (Free, Zero Signup):** [https://elecprep.com/](https://elecprep.com/)
 - **Interactive Dual-Section Score & Local Cutoff Calculator (All 18 Verified Locals):** [https://elecprep.com/ibew-aptitude-score-calculator](https://elecprep.com/ibew-aptitude-score-calculator)
