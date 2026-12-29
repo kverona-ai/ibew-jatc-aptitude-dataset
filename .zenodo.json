@@ -1,7 +1,7 @@
 {
-  "title": "IBEW & JATC Apprenticeship Aptitude Test Provider Dataset, 4-Tier Evidence Taxonomy & DST-Safe PEF Deadline Reference Toolkit (v25)",
+  "title": "IBEW & JATC Apprenticeship Aptitude Test Provider Dataset, 4-Tier Evidence Taxonomy & DST-Safe PEF Deadline Reference Toolkit (v30)",
   "upload_type": "dataset",
-  "description": "Open MIT-licensed primary-source dataset (v25, updated December 23, 2026) cataloging 18 distinct US IBEW / JATC electrical apprenticeship locals across 19 official recruitment jurisdictions and notices using a 4-tier evidence separation taxonomy (Confirmed Exam Provider vs. Published Exam Subjects vs. PEF Administrator), alongside 96 tiered Personal Experience Form (PEF) documentation checklist rules across 12 verified locals and zero-dependency ES modules for DST-safe UTC calendar-date / RFC 5545 folded .ics deadline reminders and 2D Cartesian spatial paper-folding verification. Powering ElecPrep (https://elecprep.com — 303 unique free practice items including 180-item 5-area GAN Practice Bank across 3x60 sets). Independent open dataset by kverona LLC; not affiliated with the IBEW, NECA, local JATCs, GAN Human Resources, or the Electrical Training Alliance (ETA).",
+  "description": "Open MIT-licensed primary-source dataset (v30, updated December 29, 2026) cataloging 22 distinct US IBEW / JATC electrical apprenticeship locals across 23 official recruitment jurisdictions and notices using a 4-tier evidence separation taxonomy (Confirmed Exam Provider vs. Published Exam Subjects vs. PEF Administrator), including December 29, 2026 updates for Washington DC Local 26 (2027 4,500-application cap closure -> Spring 2028), Los Angeles Local 11 (Jan 11–15, 2027 @ 7:00 AM PST Q1 TradeSchool window with 2,000 cap), Seattle Local 46 (Jan 25, 2027 new-portal reopening with provisional prior-cycle rules), San Francisco Local 6, Philadelphia Local 98 Zone 2, and Atlanta Local 613 (confirmed 5/9 NJATC/AIR cutoff), alongside 96 tiered Personal Experience Form (PEF) documentation checklist rules across 12 verified locals and zero-dependency ES modules for DST-safe UTC calendar-date / RFC 5545 folded .ics deadline reminders and 2D Cartesian spatial paper-folding verification. Powering ElecPrep (https://elecprep.com — 343 unique free practice items including a 210-item 6-area GAN Practice Bank across 3x70 sets with 30 blind-verified Problem Solving items & 82 original SVGs). Independent open dataset by kverona LLC; not affiliated with the IBEW, NECA, local JATCs, GAN Human Resources, or the Electrical Training Alliance (ETA).",
   "creators": [
     {
       "name": "kverona LLC",
@@ -28,6 +28,11 @@
     },
     {
       "identifier": "https://elecprep.com/state-jatc-requirements",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "https://elecprep.com/2027-ibew-apprenticeship-openings",
       "relation": "isDocumentedBy",
       "resource_type": "publication-other"
     },

@@ -1,7 +1,7 @@
 {
-  "schema_version": "21.0.0",
-  "revision": "v21",
-  "audit_date": "2026-12-16",
+  "schema_version": "30.0.0",
+  "revision": "v30",
+  "audit_date": "2026-12-29",
   "maintainer": "kverona LLC",
   "interactive_tool_url": "https://elecprep.com/#pef-checklist",
   "warning": "Calculated calendar dates are [ESTIMATE] reminders only. Always verify governing official deadlines, hours, and local timezones directly on your JATC portal or notice.",
@@ -13,7 +13,7 @@
       "localName": "Los Angeles Local 11 (ETI)",
       "triggerLabel": "Date ETI granted PEF portal access:",
       "windowDays": 14,
-      "fixedWindowNote": "14-day clock starts from portal access — missing deadline cancels your application (full reapplication required). Originals & sealed official transcripts are verified later if invited to boot camp.",
+      "fixedWindowNote": "Q1 2027 TradeSchool window opens Jan 11-15, 2027 @ 7:00 AM PST (2,000 cap). 14-day clock starts from portal access — missing deadline cancels your application (full reapplication required). Originals & sealed official transcripts are verified later if invited to boot camp.",
       "items": [
         {
           "tier": "req",
@@ -127,7 +127,7 @@
       "localName": "Washington, DC Local 26 (Inside Metro & Tech Services)",
       "triggerLabel": "Date you opened/began your Local 26 PEF:",
       "windowDays": 14,
-      "fixedWindowNote": "PEF closes permanently 14 days after begun (no reopening). Do not start until PDFs are ready! (2026 transition PDF applied to Inside Metro & Tech Services; verify active 2027 instructions & other tracks on jatc26.org/application-faq/.)",
+      "fixedWindowNote": "Dec 1, 2026 notice: 2027 Local 26 apprentice applications CLOSED at 4,500 cap (2028 opens Spring 2028). For existing 2027 applicants: PEF closes permanently 14 days after begun (no reopening) — do not start until PDFs are ready.",
       "items": [
         {
           "tier": "req",

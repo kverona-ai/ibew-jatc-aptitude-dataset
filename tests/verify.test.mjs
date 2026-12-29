@@ -8,16 +8,17 @@ const localsData = JSON.parse(fs.readFileSync(new URL('../data/verified-locals.j
 const pefData = JSON.parse(fs.readFileSync(new URL('../data/pef-deadlines.json', import.meta.url), 'utf8'));
 const csvRaw = fs.readFileSync(new URL('../data/verified-locals.csv', import.meta.url), 'utf8').trim();
 
-test('verified-locals.json matches 4-tier evidence counts (18 locals / 19 notices)', () => {
-  assert.equal(localsData.records.length, 19);
+test('verified-locals.json matches 4-tier evidence counts (22 locals / 23 notices)', () => {
+  assert.equal(localsData.revision, 'v30');
+  assert.equal(localsData.records.length, 23);
   const distinctLocals = new Set(localsData.records.map((r) => r.local_number));
-  assert.equal(distinctLocals.size, 18);
+  assert.equal(distinctLocals.size, 22);
 
   const byTier = {};
   for (const r of localsData.records) {
     byTier[r.evidence_tier] = (byTier[r.evidence_tier] || 0) + 1;
     assert.ok(r.primary_source_urls.length >= 1, `Missing source URL for ${r.id}`);
-    assert.ok(['2026-12-16', '2026-12-23'].includes(r.verified_date), `Unexpected verified_date ${r.verified_date} for ${r.id}`);
+    assert.ok(['2026-12-16', '2026-12-23', '2026-12-24', '2026-12-29'].includes(r.verified_date), `Unexpected verified_date ${r.verified_date} for ${r.id}`);
   }
   const l332 = localsData.records.find((r) => r.id === 'local-332-san-jose');
   assert.equal(l332.verified_date, '2026-12-23');
@@ -28,15 +29,35 @@ test('verified-locals.json matches 4-tier evidence counts (18 locals / 19 notice
   const l481 = localsData.records.find((r) => r.id === 'local-481-indianapolis');
   assert.equal(l481.verified_date, '2026-12-23');
   assert.ok(l481.key_rules_and_deadlines.includes('PEF trigger reconciliation'));
-  assert.equal(byTier.tier_1_confirmed_eta_air, 6);
-  assert.equal(byTier.tier_2_published_subjects_vendor_unnamed, 1);
+
+  // v30 primary-source assertions
+  const l26 = localsData.records.find((r) => r.id === 'local-26-dc');
+  assert.equal(l26.verified_date, '2026-12-29');
+  assert.ok(l26.key_rules_and_deadlines.includes('4,500'));
+  assert.ok(l26.cycle_status_as_of_audit.includes('Spring 2028'));
+
+  const l11 = localsData.records.find((r) => r.id === 'local-11-los-angeles');
+  assert.equal(l11.verified_date, '2026-12-29');
+  assert.ok(l11.cycle_status_as_of_audit.includes('Jan 11-15, 2027'));
+  assert.ok(l11.key_rules_and_deadlines.includes('2,000'));
+
+  const l46 = localsData.records.find((r) => r.id === 'local-46-seattle');
+  assert.equal(l46.verified_date, '2026-12-29');
+  assert.ok(l46.key_rules_and_deadlines.toLowerCase().includes('provisional'));
+
+  const l613 = localsData.records.find((r) => r.id === 'local-613-atlanta');
+  assert.equal(l613.verified_date, '2026-12-24');
+  assert.ok(l613.exam_provider.includes('5/9'));
+
+  assert.equal(byTier.tier_1_confirmed_eta_air, 7);
+  assert.equal(byTier.tier_2_published_subjects_vendor_unnamed, 2);
   assert.equal(byTier.tier_3_confirmed_gan_aptitude, 10);
-  assert.equal(byTier.tier_4_confirmed_pef_unspecified_exam_vendor, 2);
+  assert.equal(byTier.tier_4_confirmed_pef_unspecified_exam_vendor, 4);
 });
 
-test('verified-locals.csv has header + 19 data rows', () => {
+test('verified-locals.csv has header + 23 data rows', () => {
   const lines = csvRaw.split('\n');
-  assert.equal(lines.length, 20);
+  assert.equal(lines.length, 24);
 });
 
 test('pef-deadlines.json contains 12 locals and 96 checklist items', () => {
@@ -47,15 +68,11 @@ test('pef-deadlines.json contains 12 locals and 96 checklist items', () => {
 });
 
 test('DST-safe UTC addDaysIso handles spring-forward, fall-back, and leap years cleanly', () => {
-  // Across US Fall Back (Nov 1, 2026)
   assert.equal(addDaysIso('2026-10-25', 14), '2026-11-08');
   assert.equal(addDaysIso('2026-10-20', 30), '2026-11-19');
-  // Across US Spring Forward (Mar 14, 2027)
   assert.equal(addDaysIso('2027-03-01', 14), '2027-03-15');
   assert.equal(addDaysIso('2027-03-10', 14), '2027-03-24');
-  // Across Leap Day (Feb 29, 2028)
   assert.equal(addDaysIso('2028-02-20', 14), '2028-03-05');
-  // Reject invalid calendar dates
   assert.equal(addDaysIso('2027-02-29', 14), null);
   assert.equal(addDaysIso('2027-13-01', 14), null);
 });
@@ -79,14 +96,12 @@ test('computePefDeadline and buildPefIcs separate [ESTIMATE] from GOVERNING OFFI
 });
 
 test('2D Cartesian paper-folding reflection matches ElecPrep worked audit proof', () => {
-  // Published worked proof on https://elecprep.com/about#methodology
   const singleFold = unfoldHoles([{ x: 0.44, y: 0.14 }], [{ type: 'vertical', c: 0.5 }]);
   assert.deepEqual(singleFold, [
     { x: 0.44, y: 0.14 },
     { x: 0.56, y: 0.14 }
   ]);
 
-  // 2-fold (vertical + horizontal) produces 4 symmetric quadrant holes
   const quadFold = unfoldHoles(
     [{ x: 0.25, y: 0.25 }],
     [{ type: 'vertical', c: 0.5 }, { type: 'horizontal', c: 0.5 }]
@@ -98,12 +113,10 @@ test('2D Cartesian paper-folding reflection matches ElecPrep worked audit proof'
     { x: 0.75, y: 0.75 }
   ]);
 
-  // Diagonal reflection across y = x
   assert.deepEqual(reflectPoint({ x: 0.2, y: 0.8 }, { type: 'diag_main' }), { x: 0.8, y: 0.2 });
 });
 
 test('Idealized gear-train verifier matches ElecPrep worked audit proof', () => {
-  // Published worked proof: Gear A (20T, 60 RPM CW) <-> Gear B (40T) <-> Gear C (10T)
   const result = verifyGearTrain([20, 40, 10], 60, 'CW');
   assert.equal(result.outputRpm, 120);
   assert.equal(result.outputDirection, 'CW');

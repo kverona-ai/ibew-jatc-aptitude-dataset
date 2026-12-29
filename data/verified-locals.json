@@ -1,22 +1,22 @@
 {
-  "schema_version": "21.0.0",
-  "revision": "v21",
-  "audit_date": "2026-12-16",
+  "schema_version": "30.0.0",
+  "revision": "v30",
+  "audit_date": "2026-12-29",
   "maintainer": "kverona LLC",
   "website": "https://elecprep.com",
   "directory_url": "https://elecprep.com/state-jatc-requirements",
   "gan_guide_url": "https://elecprep.com/gan-aptitude-test",
   "methodology_url": "https://elecprep.com/about#methodology",
-  "verification_scope": "Internal primary-source verification by kverona LLC directly against official JATC websites, published policy PDFs, ETA guides, or NYSDOL recruitment notices on December 16, 2026 (not an external third-party audit).",
+  "verification_scope": "Internal primary-source verification by kverona LLC directly against official JATC websites, published policy PDFs, ETA guides, or NYSDOL recruitment notices on December 16-29, 2026 (not an external third-party audit).",
   "disclaimer": "Independent educational dataset by kverona LLC. Not affiliated with, endorsed by, or sponsored by the IBEW, NECA, local JATC committees, GAN Human Resources, or the Electrical Training Alliance (ETA).",
   "summary_counts": {
-    "distinct_verified_locals": 18,
-    "distinct_official_notices": 19,
-    "tier_1_confirmed_eta_air_locals": 5,
-    "tier_1_confirmed_eta_air_notices": 6,
-    "tier_2_published_subjects_vendor_unnamed_locals": 1,
+    "distinct_verified_locals": 22,
+    "distinct_official_notices": 23,
+    "tier_1_confirmed_eta_air_locals": 6,
+    "tier_1_confirmed_eta_air_notices": 7,
+    "tier_2_published_subjects_vendor_unnamed_locals": 2,
     "tier_3_confirmed_gan_aptitude_locals": 10,
-    "tier_4_confirmed_pef_unspecified_exam_vendor_locals": 2,
+    "tier_4_confirmed_pef_unspecified_exam_vendor_locals": 4,
     "pef_calculator_locals": 12,
     "pef_checklist_items_total": 96
   },
@@ -168,6 +168,27 @@
       "verified_date": "2026-12-16"
     },
     {
+      "id": "local-613-atlanta",
+      "local_number": "613",
+      "program_name": "Atlanta Electrical JATC (AEJATC)",
+      "region": "Greater Atlanta / Georgia & Alabama Jurisdiction, GA/AL",
+      "state": "GA",
+      "evidence_tier": "tier_1_confirmed_eta_air",
+      "exam_provider": "Confirmed NJATC/AIR Electrical Trades Aptitude Test (published 5/9 qualifying score)",
+      "published_subjects": "Algebra & Functions + Reading Comprehension (NJATC/AIR battery; 5 out of 9 required)",
+      "pef_administrator": "None (Confirm post-test selection steps with AEJATC)",
+      "selection_process": "TradeSchool portal -> verified uploads -> NJATC/AIR aptitude test (5/9 cutoff)",
+      "application_fee_usd": 65,
+      "fee_payment_note": "Effective Jan 1, 2027: $40 non-refundable app processing fee + $25 aptitude test fee ($65 total); veteran DD-214 Long Form processing-fee waiver via ADMIN@aejatc.org before applying",
+      "key_rules_and_deadlines": "April 2027 classes closed; next window for Jan 2028 classes opens May 1-31, 2027. Strict US DOL proof of residence required (pay stub, mortgage/deed, W-2/1099, GA Voter Registration Card, or lease; utility bills & mail rejected). Do NOT create duplicate TradeSchool accounts. Testing at 6601 Bay Circle, Peachtree Corners, GA (doors lock at start time; pen & photo ID; full-length pants only; max 1 reschedule).",
+      "cycle_status_as_of_audit": "Reopens May 1-31, 2027 (for Jan 2028 classes)",
+      "primary_source_urls": [
+        "https://sites.google.com/aejatc.org/etc/home/application-requirements/application-process-required-documents",
+        "https://sites.google.com/a/aejatc.org/aptitude-testing/announcements/must-read-test-attendance-scheduling-and-rescheduling"
+      ],
+      "verified_date": "2026-12-24"
+    },
+    {
       "id": "local-332-san-jose",
       "local_number": "332",
       "program_name": "Silicon Valley ETASV (Inside Commercial Wireman)",
@@ -190,6 +211,26 @@
       "verified_date": "2026-12-23"
     },
     {
+      "id": "local-6-san-francisco",
+      "local_number": "6",
+      "program_name": "San Francisco Electrical JATC (SFJATC)",
+      "region": "San Francisco & 9 Bay Area Counties, CA",
+      "state": "CA",
+      "evidence_tier": "tier_2_published_subjects_vendor_unnamed",
+      "exam_provider": "Not explicitly named beyond SAT-style aptitude test on inspected page",
+      "published_subjects": "Confirmed Algebraic Functions & 10th-Grade Reading Comprehension",
+      "pef_administrator": "None (Standard Oral Interview)",
+      "selection_process": "Online PDF upload -> Algebra & Reading aptitude test -> oral interview -> ranked list",
+      "application_fee_usd": null,
+      "fee_payment_note": "Scholarship covers tuition; apprentices purchase tools & books",
+      "key_rules_and_deadlines": "Currently closed (no scheduled next date posted on sfelectricaltraining.org). Online PDF uploads only (no mail/in-person drop-off). Must reside in 9 Bay Area counties (SF, San Mateo, Alameda, Contra Costa, Solano, Santa Clara, Marin, Napa, Sonoma) on CA DL/ID; age 17+ apply / 18+ w/ CA DL indenture; 1 yr HS or 1 sem college Algebra/Trig/Calc C+ (syllabus required for Math 1/Math 2) or NJATC Tech Math. Helmets to Hardhats (<=5 yr DD-214) & 4,000 C-10 hours alt tracks.",
+      "cycle_status_as_of_audit": "Closed (monitor sfelectricaltraining.org for next opening)",
+      "primary_source_urls": [
+        "https://www.sfelectricaltraining.org/?zone=/unionactive/view_page.cfm&page=JW20Courses"
+      ],
+      "verified_date": "2026-12-24"
+    },
+    {
       "id": "local-11-los-angeles",
       "local_number": "11",
       "program_name": "Electrical Training Institute (ETI) of Southern California",
@@ -202,12 +243,13 @@
       "selection_process": "GAN Aptitude Exam + PEF ranking",
       "application_fee_usd": null,
       "fee_payment_note": "Confirm current fee in ETI portal",
-      "key_rules_and_deadlines": "14-day electronic upload cutoff from portal access (missing deadline cancels application and requires full reapplication). Originals and sealed official transcripts verified later upon boot-camp invitation. Algebra I C+ required.",
-      "cycle_status_as_of_audit": "Portal-controlled intake",
+      "key_rules_and_deadlines": "Q1 2027 TradeSchool window opens Jan 11-15, 2027 @ 7:00 AM PST with a strict 2,000-application cap (Q2-Q4 Apr/Jul/Oct dates pending on laett.com). 14-day electronic PEF/doc upload cutoff from portal access (missing deadline cancels application and requires full reapplication). Originals and sealed official transcripts verified later upon boot-camp invitation. Algebra I C+ required.",
+      "cycle_status_as_of_audit": "Q1 Jan 11-15, 2027 @ 7:00 AM PST (2,000 cap)",
       "primary_source_urls": [
+        "https://www.laett.com/index.cfm?activity=return",
         "https://www.laett.com/index.cfm?page=Inside20Wireman&zone=%2Funionactive%2Fview_page.cfm"
       ],
-      "verified_date": "2026-12-16"
+      "verified_date": "2026-12-29"
     },
     {
       "id": "local-20-dallas",
@@ -243,13 +285,14 @@
       "selection_process": "Combined GAN aptitude + substantiated PEF ranking",
       "application_fee_usd": null,
       "fee_payment_note": "Verify current cycle fee on jatc26.org/application-faq/",
-      "key_rules_and_deadlines": "PEF closes permanently 2 weeks (14 days) after begun. Only substantiated uploaded documents earn PEF credit; prior TradeSchool files must be re-uploaded; prior aptitude and interview scores do not transfer. 2026 transition PDF covers Inside Metro & Tech Services—verify active 2027 instructions.",
-      "cycle_status_as_of_audit": "Verify active 2027 FAQ",
+      "key_rules_and_deadlines": "Dec 1, 2026 official announcement: 2027 apprentice applications CLOSED after reaching the 4,500-application limit; 2028 apprentice applications open Spring 2028. For existing 2027 applicants: PEF closes permanently 2 weeks (14 days) after begun; only substantiated uploaded documents earn PEF credit; prior TradeSchool files must be re-uploaded; prior aptitude and interview scores do not transfer.",
+      "cycle_status_as_of_audit": "2027 CLOSED Dec 1, 2026 (4,500 cap) -> 2028 opens Spring 2028",
       "primary_source_urls": [
+        "https://www.ibewlocal26.org/",
         "https://www.jatc26.org/wp-content/uploads/2026/02/GAN-Bullet-Points-1.pdf",
         "https://www.jatc26.org/application-faq/"
       ],
-      "verified_date": "2026-12-16"
+      "verified_date": "2026-12-29"
     },
     {
       "id": "local-68-denver",
@@ -436,6 +479,50 @@
         "https://ejatt.com/about-in-tech/faqs/"
       ],
       "verified_date": "2026-12-16"
+    },
+    {
+      "id": "local-46-seattle",
+      "local_number": "46",
+      "program_name": "Puget Sound Electrical JATC (PSEJATC)",
+      "region": "Seattle / King, Kitsap, Jefferson & Clallam Counties, WA",
+      "state": "WA",
+      "evidence_tier": "tier_4_confirmed_pef_unspecified_exam_vendor",
+      "exam_provider": "Updated 2027 selection & testing rules pending early-Jan 2027 PSEJATC posting (treat prior-cycle format as provisional)",
+      "published_subjects": "Pending early-January 2027 PSEJATC updated selection instructions",
+      "pef_administrator": "Pending early-January 2027 PSEJATC updated selection instructions",
+      "selection_process": "New online portal reopens Mon Jan 25, 2027 @ 9:00 AM; updated instructions posting early Jan 2027",
+      "application_fee_usd": 75,
+      "fee_payment_note": "Prior-cycle (provisional pending Jan 2027 update): $75 fee; veterans w/ 36+ mo active duty/deployment email DD-214 to michelle@psejatc.org BEFORE applying for 1x waiver + interview qualification",
+      "key_rules_and_deadlines": "Reopens Mon Jan 25, 2027 @ 9:00 AM via new online portal; PSEJATC states updated application/selection instructions will post early Jan 2027 (treat prior-cycle $75 fee, 60-day completion window, and sealed-envelope or direct 3rd-party Parchment/eScripts/NSC transcript rules as provisional). Diplomas rejected as proof of graduation; 1 yr HS Algebra or Integrated Math C+ / college algebra C+ / ETA Online Tech Math.",
+      "cycle_status_as_of_audit": "Reopens Jan 25, 2027 @ 9:00 AM (new portal; rules provisional)",
+      "primary_source_urls": [
+        "https://www.psejatc.org/careers/apply-now/",
+        "https://www.psejatc.org/careers/faqs/",
+        "https://www.psejatc.org/careers/veterans/"
+      ],
+      "verified_date": "2026-12-29"
+    },
+    {
+      "id": "local-98-philadelphia-zone2",
+      "local_number": "98",
+      "program_name": "ATEI Zone 2 Collegeville (IBEW Local 98)",
+      "region": "Collegeville / Suburban Philadelphia (Zone 2), PA",
+      "state": "PA",
+      "evidence_tier": "tier_4_confirmed_pef_unspecified_exam_vendor",
+      "exam_provider": "Aptitude test vendor not named on inspected Zone 2 pre-visit apply page (Zone 1 atei98.org unresponsive during check)",
+      "published_subjects": "Not itemized on inspected Zone 2 pre-visit page; confirm directly with ATEI",
+      "pef_administrator": "None stated on inspected Zone 2 page",
+      "selection_process": "In-person payment & on-site computer completion -> multi-step portal updates",
+      "application_fee_usd": 100,
+      "fee_payment_note": "$100.00 non-refundable Money Order payable to ATEI (no cash, no personal checks)",
+      "key_rules_and_deadlines": "Zone 2 (4020 Crosskeys Rd, Collegeville, PA 19426) open in person Jan 4-Apr 16, 2027 (Mon-Fri 9:00 AM-4:00 PM; call 610-489-6399 ahead). Must already meet age 18+, HS/GED, and 1 full year HS Algebra passed BEFORE applying (non-refundable if unqualified). Entire application must be finished ON-SITE on dedicated computer. Zone 1 (Philadelphia) operates separately.",
+      "cycle_status_as_of_audit": "Zone 2 opens Jan 4-Apr 16, 2027 (in person)",
+      "primary_source_urls": [
+        "https://www.atei98z2.org/",
+        "https://www.atei98z2.org/apply",
+        "https://www.ibew98.org/training/"
+      ],
+      "verified_date": "2026-12-24"
     }
   ]
 }
